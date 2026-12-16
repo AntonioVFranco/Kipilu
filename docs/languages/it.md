@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://antoniovfranco.com"><img src="../assets/blog-it.png" alt="Blog" height="36"></a> <a href="https://www.linkedin.com/in/antoniovfranco/"><img src="../assets/linkedin.svg" alt="LinkedIn" height="36"></a></p>
 
-<p align="center" dir="ltr">Scrivimi pure a <bdi dir="ltr">contact@antoniovfranco.com</bdi>.</p>
+<p align="center" dir="ltr">Scrivimi pure a <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
 <p align="center"><img src="../assets/cover.webp" alt="Kipilu" width="960"></p>
 

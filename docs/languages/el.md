@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://antoniovfranco.com"><img src="../assets/blog-el.png" alt="Διαβάστε το ιστολόγιό μου" height="36"></a> <a href="https://www.linkedin.com/in/antoniovfranco/"><img src="../assets/linkedin.svg" alt="LinkedIn" height="36"></a></p>
 
-<p align="center" dir="ltr">Για ερωτήσεις ή προτάσεις, γράψτε μου στο <bdi dir="ltr">contact@antoniovfranco.com</bdi>.</p>
+<p align="center" dir="ltr">Για ερωτήσεις ή προτάσεις, γράψτε μου στο <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
 <p align="center"><img src="../assets/cover-el.webp" alt="Kipilu / Κιπιλού" width="960"></p>
 

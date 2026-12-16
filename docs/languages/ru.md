@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://antoniovfranco.com"><img src="../assets/blog-ru.png" alt="Читать мой блог" height="36"></a> <a href="https://www.linkedin.com/in/antoniovfranco/"><img src="../assets/linkedin.svg" alt="LinkedIn" height="36"></a></p>
 
-<p align="center" dir="ltr">Вопросы и предложения присылайте на <bdi dir="ltr">contact@antoniovfranco.com</bdi>.</p>
+<p align="center" dir="ltr">Вопросы и предложения присылайте на <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
 <p align="center"><img src="../assets/cover-ru.webp" alt="Kipilu / Кипилу" width="960"></p>
 
