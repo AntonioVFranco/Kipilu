@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">질문이나 제안이 있다면 <bdi dir="ltr">contact@antoniovfranco.com</bdi>으로 편하게 연락해 주세요.</p>
 
-<p align="center"><img src="../assets/cover-ko.webp" alt="Kipilu / 키필루" width="960"></p>
+<p align="center"><img src="../assets/cover-ko.png" alt="Kipilu / 키필루" width="960"></p>
 
 <p dir="ltr">Kipilu는 Android용 플로팅 메모장입니다. Chrome이나 다른 앱에서 눈에 띄는 단어나 표현을 복사한 뒤, 읽던 화면을 벗어나지 않고 저장할 수 있습니다.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">스크린샷</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="플로팅 메모장" width="320"> <img src="../assets/fullscreen.webp" alt="전체 화면 편집기" width="260"></p>
+<p align="center"><img src="../assets/screenshots/ko-floating.png" alt="플로팅 메모장" width="320"> <img src="../assets/screenshots/ko-fullscreen.png" alt="전체 화면 편집기" width="260"></p>
 
 <p align="center" dir="ltr"><em>예시 메모가 담긴 Android 테스트 화면입니다.</em></p>
 

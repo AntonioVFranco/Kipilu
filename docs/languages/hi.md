@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">सवाल या सुझाव हों तो <bdi dir="ltr">contact@antoniovfranco.com</bdi> पर लिखें।</p>
 
-<p align="center"><img src="../assets/cover-hi.webp" alt="Kipilu / किपिलु" width="960"></p>
+<p align="center"><img src="../assets/cover-hi.png" alt="Kipilu / किपिलु" width="960"></p>
 
 <p dir="ltr">Kipilu Android के लिए एक फ़्लोटिंग नोटपैड है। Chrome या किसी दूसरे ऐप में पढ़ते समय कोई शब्द या वाक्यांश पसंद आए, तो उसे कॉपी करके वहीं से सहेज लें।</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">स्क्रीनशॉट</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="फ़्लोटिंग नोटपैड" width="320"> <img src="../assets/fullscreen.webp" alt="फ़ुल स्क्रीन एडिटर" width="260"></p>
+<p align="center"><img src="../assets/screenshots/hi-floating.png" alt="फ़्लोटिंग नोटपैड" width="320"> <img src="../assets/screenshots/hi-fullscreen.png" alt="फ़ुल स्क्रीन एडिटर" width="260"></p>
 
 <p align="center" dir="ltr"><em>उदाहरण नोट्स के साथ Android परीक्षण की स्क्रीनशॉट।</em></p>
 

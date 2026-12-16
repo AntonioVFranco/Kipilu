@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">Για ερωτήσεις ή προτάσεις, γράψτε μου στο <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover-el.webp" alt="Kipilu / Κιπιλού" width="960"></p>
+<p align="center"><img src="../assets/cover-el.png" alt="Kipilu / Κιπιλού" width="960"></p>
 
 <p dir="ltr">Το Kipilu είναι ένα σημειωματάριο για Android που εμφανίζεται πάνω από άλλες εφαρμογές. Αν μια λέξη ή φράση σάς τραβήξει την προσοχή στο Chrome ή σε άλλη εφαρμογή, μπορείτε να την αντιγράψετε και να την αποθηκεύσετε χωρίς να διακόψετε την ανάγνωση.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">Στιγμιότυπα οθόνης</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="Αιωρούμενο σημειωματάριο" width="320"> <img src="../assets/fullscreen.webp" alt="Επεξεργαστής σε πλήρη οθόνη" width="260"></p>
+<p align="center"><img src="../assets/screenshots/el-floating.png" alt="Αιωρούμενο σημειωματάριο" width="320"> <img src="../assets/screenshots/el-fullscreen.png" alt="Επεξεργαστής σε πλήρη οθόνη" width="260"></p>
 
 <p align="center" dir="ltr"><em>Στιγμιότυπα από δοκιμή σε Android με ενδεικτικές σημειώσεις.</em></p>
 

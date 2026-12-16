@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">Schreib mir gerne an <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover.webp" alt="Kipilu" width="960"></p>
+<p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
 <p dir="ltr">Kipilu ist ein schwebender Notizblock für Android. Wenn du in Chrome oder einer anderen App ein Wort findest, das du dir merken möchtest, kopiere es direkt in deine Liste, ohne den Lesefluss zu unterbrechen.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">Screenshots</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="Schwebender Notizblock" width="320"> <img src="../assets/fullscreen.webp" alt="Vollbild-Editor" width="260"></p>
+<p align="center"><img src="../assets/screenshots/de-floating.png" alt="Schwebender Notizblock" width="320"> <img src="../assets/screenshots/de-fullscreen.png" alt="Vollbild-Editor" width="260"></p>
 
 <p align="center" dir="ltr"><em>Android-Testaufnahmen mit Beispielnotizen.</em></p>
 

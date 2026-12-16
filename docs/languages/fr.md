@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">N’hésitez pas à m’écrire à <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover.webp" alt="Kipilu" width="960"></p>
+<p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
 <p dir="ltr">Kipilu est un bloc-notes flottant pour Android. Si un mot vous intéresse pendant une lecture dans Chrome ou une autre application, copiez-le et ajoutez-le à votre liste sans quitter la page.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">Captures d’écran</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="Bloc-notes flottant" width="320"> <img src="../assets/fullscreen.webp" alt="Éditeur en plein écran" width="260"></p>
+<p align="center"><img src="../assets/screenshots/fr-floating.png" alt="Bloc-notes flottant" width="320"> <img src="../assets/screenshots/fr-fullscreen.png" alt="Éditeur en plein écran" width="260"></p>
 
 <p align="center" dir="ltr"><em>Captures de test sous Android, avec des notes d’exemple.</em></p>
 

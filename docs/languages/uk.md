@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">Маєте запитання чи пропозиції? Напишіть мені: <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover-uk.webp" alt="Kipilu / Кіпілу" width="960"></p>
+<p align="center"><img src="../assets/cover-uk.png" alt="Kipilu / Кіпілу" width="960"></p>
 
 <p dir="ltr">Kipilu — плавучий блокнот для Android. Якщо в Chrome чи іншому застосунку вам трапилося цікаве слово або фраза, скопіюйте й збережіть їх, не перериваючи читання.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">Знімки екрана</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="Плаваючий нотатник" width="320"> <img src="../assets/fullscreen.webp" alt="Повноекранний редактор" width="260"></p>
+<p align="center"><img src="../assets/screenshots/uk-floating.png" alt="Плаваючий нотатник" width="320"> <img src="../assets/screenshots/uk-fullscreen.png" alt="Повноекранний редактор" width="260"></p>
 
 <p align="center" dir="ltr"><em>Знімки з тестового середовища Android із прикладами нотаток.</em></p>
 

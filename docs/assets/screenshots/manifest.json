@@ -1,0 +1,605 @@
+{
+  "source": "Kipilu 0.3.1 UI • Compose / Robolectric 4.18.1, Android API 35 native graphics • synthetic notes",
+  "modes": {
+    "floating": "Expanded Bubble service window, dark jade, 352 × 316 dp, 960 dpi. Native Material corners.",
+    "fullscreen": "MainActivity, light indigo, 360 × 720 dp, 640 dpi. Documentation mask with 28 dp corner radius."
+  },
+  "checks": [
+    "Selected Android resource locale",
+    "Rendered UI labels and accessibility actions match localized resources",
+    "Exact synthetic note in editable field",
+    "Layout direction and action order",
+    "Distinct decoded RGBA images and note regions",
+    "Verified corner transparency and opaque interior",
+    "Visual review of all 16 locales"
+  ],
+  "locales": {
+    "en": {
+      "tag": "en",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Notes",
+        "paste": "Paste",
+        "copyAll": "Copy all",
+        "floatingBubble": "Floating bubble"
+      },
+      "syntheticNotes": [
+        "morning light",
+        "quiet street",
+        "after the rain",
+        "fresh air",
+        "on the way home"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "en-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 130640,
+        "sha256": "774c5e6288ceabc47f255768ea34d5931b2cf0d31e25ce54cbc645eb82325cbc"
+      },
+      "fullscreen": {
+        "file": "en-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 106280,
+        "sha256": "ef651bfd2fbeb2e64caa9c5b3349e315f0ec43e0fcc97bd67aab158bb8f1fe8c"
+      }
+    },
+    "hi": {
+      "tag": "hi",
+      "direction": "ltr",
+      "labels": {
+        "notes": "नोट्स",
+        "paste": "पेस्ट करें",
+        "copyAll": "सब कॉपी करें",
+        "floatingBubble": "फ़्लोटिंग बबल"
+      },
+      "syntheticNotes": [
+        "सुबह की रोशनी",
+        "शांत गली",
+        "बारिश के बाद",
+        "ताज़ी हवा",
+        "घर लौटते समय"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "hi-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 139988,
+        "sha256": "ca71fb29e6782254d6b4d0f873779f1836c9d921b23d00d7e193df40c1d10c7f"
+      },
+      "fullscreen": {
+        "file": "hi-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 111664,
+        "sha256": "426237face0e990aca0a93253805bb519632dae04bef36c60faf525c54bb5f40"
+      }
+    },
+    "pt": {
+      "tag": "pt-BR",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Notas",
+        "paste": "Colar",
+        "copyAll": "Copiar tudo",
+        "floatingBubble": "Bolha flutuante"
+      },
+      "syntheticNotes": [
+        "luz da manhã",
+        "rua tranquila",
+        "depois da chuva",
+        "ar fresco",
+        "a caminho de casa"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "pt-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 142763,
+        "sha256": "494b5f7a43cbc12826b1bbe3322a07c4d19423b92b22f4ea17f9d30b95fddc49"
+      },
+      "fullscreen": {
+        "file": "pt-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 112480,
+        "sha256": "4a92a69f993fdc203759d2f7bd9e2299c371d121967b98bc30af17ecf1a8ada8"
+      }
+    },
+    "es": {
+      "tag": "es",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Notas",
+        "paste": "Pegar",
+        "copyAll": "Copiar todo",
+        "floatingBubble": "Burbuja flotante"
+      },
+      "syntheticNotes": [
+        "luz de la mañana",
+        "calle tranquila",
+        "después de la lluvia",
+        "aire fresco",
+        "de camino a casa"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "es-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 145283,
+        "sha256": "e43c4057eacd5755a72569e41eedcff102c8cf1d015529452bb5c94b792d413f"
+      },
+      "fullscreen": {
+        "file": "es-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 115456,
+        "sha256": "bf397d09340d2a9cbf0baf8d10bb075a854037acc4d2869d849925c25ff26c3d"
+      }
+    },
+    "it": {
+      "tag": "it",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Note",
+        "paste": "Incolla",
+        "copyAll": "Copia tutto",
+        "floatingBubble": "Bolla mobile"
+      },
+      "syntheticNotes": [
+        "luce del mattino",
+        "strada tranquilla",
+        "dopo la pioggia",
+        "aria fresca",
+        "tornando a casa"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "it-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 137592,
+        "sha256": "be4d4f15f3a5d2dd688b081aba9124adccb043704f9522572d54add4f7e4d3a6"
+      },
+      "fullscreen": {
+        "file": "it-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 110992,
+        "sha256": "eaabf8389af3a96ca9c3afc721dbb9d3b22fd75c5155f76403c2ae634fb2e8bb"
+      }
+    },
+    "fr": {
+      "tag": "fr",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Notes",
+        "paste": "Coller",
+        "copyAll": "Tout copier",
+        "floatingBubble": "Bulle flottante"
+      },
+      "syntheticNotes": [
+        "lumière du matin",
+        "rue calme",
+        "après la pluie",
+        "air frais",
+        "sur le chemin du retour"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "fr-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 132263,
+        "sha256": "2f6e02a9ab9d9413bf311c701862c7d48869ce0e5eca06cdc9bc386545ef5e2e"
+      },
+      "fullscreen": {
+        "file": "fr-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 106553,
+        "sha256": "8ea235bf36a18679b28cb1ab97284813ff411122bd95914447bc3289d714a71f"
+      }
+    },
+    "de": {
+      "tag": "de",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Notizen",
+        "paste": "Einfügen",
+        "copyAll": "Alles kopieren",
+        "floatingBubble": "Schwebende Blase"
+      },
+      "syntheticNotes": [
+        "Morgenlicht",
+        "ruhige Straße",
+        "nach dem Regen",
+        "frische Luft",
+        "auf dem Heimweg"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "de-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 150410,
+        "sha256": "f1b5f96ed4f7d0238a11fa7b3c9c394f715e892556b5a4eb4e70c02c22752160"
+      },
+      "fullscreen": {
+        "file": "de-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 123482,
+        "sha256": "829b801cb82085d7756f09a92662d7da731efe8368e6a00590ad8b8b8de94f3f"
+      }
+    },
+    "el": {
+      "tag": "el",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Σημειώσεις",
+        "paste": "Επικόλληση",
+        "copyAll": "Αντιγραφή όλων",
+        "floatingBubble": "Αιωρούμενη φυσαλίδα"
+      },
+      "syntheticNotes": [
+        "πρωινό φως",
+        "ήσυχος δρόμος",
+        "μετά τη βροχή",
+        "καθαρός αέρας",
+        "στον δρόμο για το σπίτι"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "el-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 174917,
+        "sha256": "67dfca1209d70f010165501131d1157076328e79fa1c55ad9ffeaa2154619dd9"
+      },
+      "fullscreen": {
+        "file": "el-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 139388,
+        "sha256": "f305f7ae017e5ae7b0322d02a3a14b4d85d8108f84e73b750346af08b4057ef8"
+      }
+    },
+    "tr": {
+      "tag": "tr",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Notlar",
+        "paste": "Yapıştır",
+        "copyAll": "Tümünü kopyala",
+        "floatingBubble": "Yüzen baloncuk"
+      },
+      "syntheticNotes": [
+        "sabah ışığı",
+        "sessiz sokak",
+        "yağmurdan sonra",
+        "temiz hava",
+        "eve dönerken"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "tr-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 144184,
+        "sha256": "6c7010e428ce7ed0c818b5af4dc4b8fd71784cc68ab1d2ad6ec1b8b3de62f668"
+      },
+      "fullscreen": {
+        "file": "tr-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 117077,
+        "sha256": "b3da5c58cb2a7a2b7188a875a94e52a40f03748665d4ad954ef28114d12583a8"
+      }
+    },
+    "fa": {
+      "tag": "fa",
+      "direction": "rtl",
+      "labels": {
+        "notes": "یادداشت‌ها",
+        "paste": "جای‌گذاری",
+        "copyAll": "کپی همه",
+        "floatingBubble": "حباب شناور"
+      },
+      "syntheticNotes": [
+        "نور صبح",
+        "کوچهٔ خلوت",
+        "بعد از باران",
+        "هوای تازه",
+        "در راه خانه"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "fa-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 146820,
+        "sha256": "91a3af08cace40f64476d39c5068452ba99fe9d57bf030e33975ebfefee42dd3"
+      },
+      "fullscreen": {
+        "file": "fa-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 111506,
+        "sha256": "64486f9c0e1c1527f6025d0061de83b7640c84dfe839ed35b3eebb6d758c4c6e"
+      }
+    },
+    "ar": {
+      "tag": "ar",
+      "direction": "rtl",
+      "labels": {
+        "notes": "الملاحظات",
+        "paste": "لصق",
+        "copyAll": "نسخ الكل",
+        "floatingBubble": "الفقاعة العائمة"
+      },
+      "syntheticNotes": [
+        "ضوء الصباح",
+        "شارع هادئ",
+        "بعد المطر",
+        "هواء نقي",
+        "في الطريق إلى البيت"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "ar-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 156859,
+        "sha256": "6942bea0002c3d8f6a2dc91a9f33b3e4a12b2a0c3c35d53637ff187055b8b207"
+      },
+      "fullscreen": {
+        "file": "ar-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 118801,
+        "sha256": "330d449b7fd70fe3d08a7dccd5d8adb7afa1e8ac25e3a41482088d168c992ea9"
+      }
+    },
+    "ru": {
+      "tag": "ru",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Заметки",
+        "paste": "Вставить",
+        "copyAll": "Копировать всё",
+        "floatingBubble": "Плавающий значок"
+      },
+      "syntheticNotes": [
+        "утренний свет",
+        "тихая улица",
+        "после дождя",
+        "свежий воздух",
+        "по дороге домой"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "ru-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 151031,
+        "sha256": "761dd0abddc5e5935e54242f8bceb7937ad2c4cd9085d032c3095c75806f46c8"
+      },
+      "fullscreen": {
+        "file": "ru-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 119499,
+        "sha256": "fd6be369b35500b227a2c3ed4964b3a26ad80a9b6b308ee8d25a7228163f6c0b"
+      }
+    },
+    "uk": {
+      "tag": "uk",
+      "direction": "ltr",
+      "labels": {
+        "notes": "Нотатки",
+        "paste": "Вставити",
+        "copyAll": "Копіювати все",
+        "floatingBubble": "Рухома бульбашка"
+      },
+      "syntheticNotes": [
+        "ранкове світло",
+        "тиха вулиця",
+        "після дощу",
+        "свіже повітря",
+        "дорогою додому"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "uk-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 144336,
+        "sha256": "e7274587219429b538eaca059682129f3627581cb7d6593733c5d75da7c731dc"
+      },
+      "fullscreen": {
+        "file": "uk-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 118963,
+        "sha256": "cf18551df72ad7d8874009da01b3ef228b94c5858e43bde2f693e3a59213de14"
+      }
+    },
+    "zh": {
+      "tag": "zh-Hans",
+      "direction": "ltr",
+      "labels": {
+        "notes": "笔记",
+        "paste": "粘贴",
+        "copyAll": "全部复制",
+        "floatingBubble": "悬浮气泡"
+      },
+      "syntheticNotes": [
+        "清晨的阳光",
+        "安静的街道",
+        "雨后",
+        "新鲜空气",
+        "回家的路上"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "zh-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 137352,
+        "sha256": "0b40317ef62e5c322ed090942e54794fd3a42a417263e55859c2fc746c085eb3"
+      },
+      "fullscreen": {
+        "file": "zh-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 113394,
+        "sha256": "4dc657da60fd6f5ee0950d536f620fcd4bf7e3fa10205551debf693ce442c6f6"
+      }
+    },
+    "ja": {
+      "tag": "ja",
+      "direction": "ltr",
+      "labels": {
+        "notes": "メモ",
+        "paste": "貼り付け",
+        "copyAll": "すべてコピー",
+        "floatingBubble": "フローティングバブル"
+      },
+      "syntheticNotes": [
+        "朝の光",
+        "静かな通り",
+        "雨上がり",
+        "新鮮な空気",
+        "家への帰り道"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "ja-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 157876,
+        "sha256": "6912bec0dbadba8e67186b8c78c49ff448a1ac0cf9dca14cae3651523f1712f7"
+      },
+      "fullscreen": {
+        "file": "ja-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 130767,
+        "sha256": "7eb92fa9f2ff11bbcece38ecaa15717ff18a7bc30059189cc3b8246a96a9e87d"
+      }
+    },
+    "ko": {
+      "tag": "ko",
+      "direction": "ltr",
+      "labels": {
+        "notes": "메모",
+        "paste": "붙여넣기",
+        "copyAll": "모두 복사",
+        "floatingBubble": "플로팅 버블"
+      },
+      "syntheticNotes": [
+        "아침 햇살",
+        "조용한 거리",
+        "비가 그친 뒤",
+        "신선한 공기",
+        "집에 가는 길"
+      ],
+      "checksPassed": true,
+      "floating": {
+        "file": "ko-floating.png",
+        "width": 2112,
+        "height": 1896,
+        "bytes": 111792,
+        "sha256": "deccb940a8ccd918cf4d4daa5e85c5d462bb00250b80d435dd54590b2cc6d542"
+      },
+      "fullscreen": {
+        "file": "ko-fullscreen.png",
+        "width": 1440,
+        "height": 2880,
+        "bytes": 95082,
+        "sha256": "93a97d6c8e225827f9930657fcd702d458aae309c590aa3289b8b908afdfc63b"
+      }
+    }
+  },
+  "covers": {
+    "source": "Existing 2172 × 724 WebPs resampled to 3240 × 1080, 83 px transparent corner radius",
+    "assets": [
+      {
+        "file": "cover.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1802232,
+        "sha256": "a0a2d283da603280830ef49000f8e4e863b6109511599b77ab8586fc73bc12dc"
+      },
+      {
+        "file": "cover-ar.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1674883,
+        "sha256": "c0430e42339edf163a12ac59043f16371fd14a8a5d28254da71871757454146a"
+      },
+      {
+        "file": "cover-el.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1681439,
+        "sha256": "5a760e70ce197ebcf3597189a5068c815140bd8fdfa216974e0af7f7bafdf4d2"
+      },
+      {
+        "file": "cover-fa.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1835456,
+        "sha256": "4668f334b6d29a3a3b1babb635897d11276c034cfa1c088108f335853ec005fd"
+      },
+      {
+        "file": "cover-hi.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1678799,
+        "sha256": "df58afe26804714e47508fd0b4633b7dffee0a9c456d75dd2d63232ccf2925a1"
+      },
+      {
+        "file": "cover-ja.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1832023,
+        "sha256": "22c991e3226232cfbf58f97b7b5123393e7b70021015b73b7dbcf9e1f76acffc"
+      },
+      {
+        "file": "cover-ko.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1821213,
+        "sha256": "ab9fd7f0da892573f5c88065cc42b168c8fcc1963dbdee6468be7cc7b1314a0c"
+      },
+      {
+        "file": "cover-ru.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1674775,
+        "sha256": "9cee9bf198e10b4ae8009146b60c13337722e6a6870129bbf64702dbc7998d90"
+      },
+      {
+        "file": "cover-uk.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1669597,
+        "sha256": "14384ace29a34a29ca4c548023766edb5e8022836f7c9fd526ff9a96f18e1395"
+      },
+      {
+        "file": "cover-zh.png",
+        "width": 3240,
+        "height": 1080,
+        "bytes": 1836216,
+        "sha256": "5bf3ff3b1f977a1891f2ff5283f2584efac86bee32c2a95ac7910786731e25d4"
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">Sorunuz veya öneriniz varsa bana yazabilirsiniz: <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover.webp" alt="Kipilu" width="960"></p>
+<p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
 <p dir="ltr">Kipilu, Android için ekranda yüzen bir not defteri. Chrome’da ya da başka bir uygulamada gözünüze çarpan bir kelimeyi veya ifadeyi, okuduğunuz yerden ayrılmadan kopyalayıp kaydedebilirsiniz.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">Ekran görüntüleri</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="Yüzen not defteri" width="320"> <img src="../assets/fullscreen.webp" alt="Tam ekran düzenleyici" width="260"></p>
+<p align="center"><img src="../assets/screenshots/tr-floating.png" alt="Yüzen not defteri" width="320"> <img src="../assets/screenshots/tr-fullscreen.png" alt="Tam ekran düzenleyici" width="260"></p>
 
 <p align="center" dir="ltr"><em>Örnek notlarla Android testinden alınan ekran görüntüleri.</em></p>
 

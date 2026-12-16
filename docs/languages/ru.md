@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">Вопросы и предложения присылайте на <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover-ru.webp" alt="Kipilu / Кипилу" width="960"></p>
+<p align="center"><img src="../assets/cover-ru.png" alt="Kipilu / Кипилу" width="960"></p>
 
 <p dir="ltr">Kipilu представляет собой блокнот для Android, который открывается поверх других приложений. Если во время чтения в Chrome или другом приложении вам встретилось интересное слово или выражение, скопируйте и сохраните его, не уходя со страницы.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">Снимки экрана</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="Плавающий блокнот" width="320"> <img src="../assets/fullscreen.webp" alt="Полноэкранный редактор" width="260"></p>
+<p align="center"><img src="../assets/screenshots/ru-floating.png" alt="Плавающий блокнот" width="320"> <img src="../assets/screenshots/ru-fullscreen.png" alt="Полноэкранный редактор" width="260"></p>
 
 <p align="center" dir="ltr"><em>Снимки из тестовой среды Android с примерами заметок.</em></p>
 

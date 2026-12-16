@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">ご質問やご提案は <bdi dir="ltr">contact@antoniovfranco.com</bdi> までお気軽にどうぞ。</p>
 
-<p align="center"><img src="../assets/cover-ja.webp" alt="Kipilu / キピル" width="960"></p>
+<p align="center"><img src="../assets/cover-ja.png" alt="Kipilu / キピル" width="960"></p>
 
 <p dir="ltr">Kipilu は、Android で使えるフローティングメモです。Chrome やほかのアプリで気になった単語やフレーズを、読んでいる画面を離れずにコピーして残せます。</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">スクリーンショット</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="フローティングメモ" width="320"> <img src="../assets/fullscreen.webp" alt="全画面エディター" width="260"></p>
+<p align="center"><img src="../assets/screenshots/ja-floating.png" alt="フローティングメモ" width="320"> <img src="../assets/screenshots/ja-fullscreen.png" alt="全画面エディター" width="260"></p>
 
 <p align="center" dir="ltr"><em>サンプルのメモを使った Android テスト画面です。</em></p>
 

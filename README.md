@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">Feel free to write to me at <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="docs/assets/cover.webp" alt="Kipilu" width="960"></p>
+<p align="center"><img src="docs/assets/cover.png" alt="Kipilu" width="960"></p>
 
 <p dir="ltr">Kipilu is a floating notepad for Android. When you come across a word you want to keep in Chrome or another app, copy it and add it to your list without leaving what you’re reading.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">Screenshots</h2>
 
-<p align="center"><img src="docs/assets/floating.webp" alt="Floating notepad" width="320"> <img src="docs/assets/fullscreen.webp" alt="Full-screen editor" width="260"></p>
+<p align="center"><img src="docs/assets/screenshots/en-floating.png" alt="Floating notepad" width="320"> <img src="docs/assets/screenshots/en-fullscreen.png" alt="Full-screen editor" width="260"></p>
 
 <p align="center" dir="ltr"><em>Android test captures with sample notes.</em></p>
 

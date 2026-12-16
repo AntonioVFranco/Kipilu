@@ -4,7 +4,7 @@
 
 <p align="center" dir="rtl">للأسئلة أو الاقتراحات، راسلني على <bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover-ar.webp" alt="Kipilu / كيبيلو" width="960"></p>
+<p align="center"><img src="../assets/cover-ar.png" alt="Kipilu / كيبيلو" width="960"></p>
 
 <p dir="rtl">Kipilu مفكّرة عائمة لنظام أندرويد. إذا لفتت انتباهك كلمة أو عبارة أثناء القراءة في Chrome أو في تطبيق آخر، يمكنك نسخها وحفظها دون مغادرة صفحة القراءة.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="rtl">لقطات الشاشة</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="المفكرة العائمة" width="320"> <img src="../assets/fullscreen.webp" alt="المحرر بملء الشاشة" width="260"></p>
+<p align="center"><img src="../assets/screenshots/ar-floating.png" alt="المفكرة العائمة" width="320"> <img src="../assets/screenshots/ar-fullscreen.png" alt="المحرر بملء الشاشة" width="260"></p>
 
 <p align="center" dir="rtl"><em>لقطات من اختبارات Android تتضمن ملاحظات تجريبية.</em></p>
 

@@ -4,7 +4,7 @@
 
 <p align="center" dir="rtl">برای پرسش یا پیشنهاد به <bdi dir="ltr">contact@antoniovfranco.com</bdi> ایمیل بزنید.</p>
 
-<p align="center"><img src="../assets/cover-fa.webp" alt="Kipilu / کیپیلو" width="960"></p>
+<p align="center"><img src="../assets/cover-fa.png" alt="Kipilu / کیپیلو" width="960"></p>
 
 <p dir="rtl">Kipilu یک دفترچهٔ یادداشت شناور برای اندروید است. اگر هنگام مطالعه در کروم یا برنامه‌ای دیگر به واژه یا عبارتی برخوردید که توجهتان را جلب کرد، آن را کپی و ذخیره کنید، بدون اینکه از صفحه‌ای که می‌خوانید خارج شوید.</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="rtl">نماگرفت‌ها</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="دفترچهٔ یادداشت شناور" width="320"> <img src="../assets/fullscreen.webp" alt="ویرایشگر تمام‌صفحه" width="260"></p>
+<p align="center"><img src="../assets/screenshots/fa-floating.png" alt="دفترچهٔ یادداشت شناور" width="320"> <img src="../assets/screenshots/fa-fullscreen.png" alt="ویرایشگر تمام‌صفحه" width="260"></p>
 
 <p align="center" dir="rtl"><em>نماگرفت‌های آزمایشی اندروید با یادداشت‌های نمونه.</em></p>
 

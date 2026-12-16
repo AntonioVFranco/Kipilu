@@ -4,7 +4,7 @@
 
 <p align="center" dir="ltr">有问题或建议？欢迎发邮件给我：<bdi dir="ltr">contact@antoniovfranco.com</bdi></p>
 
-<p align="center"><img src="../assets/cover-zh.webp" alt="Kipilu / 基皮卢" width="960"></p>
+<p align="center"><img src="../assets/cover-zh.png" alt="Kipilu / 基皮卢" width="960"></p>
 
 <p dir="ltr">Kipilu 是一款 Android 悬浮记事本。在 Chrome 或其他应用里看到想记下的词语或短语时，复制并保存即可，不用离开正在阅读的页面。</p>
 
@@ -26,7 +26,7 @@
 
 <h2 dir="ltr">应用截图</h2>
 
-<p align="center"><img src="../assets/floating.webp" alt="悬浮记事本" width="320"> <img src="../assets/fullscreen.webp" alt="全屏编辑器" width="260"></p>
+<p align="center"><img src="../assets/screenshots/zh-floating.png" alt="悬浮记事本" width="320"> <img src="../assets/screenshots/zh-fullscreen.png" alt="全屏编辑器" width="260"></p>
 
 <p align="center" dir="ltr"><em>Android 测试截图，内容为示例笔记。</em></p>
 
