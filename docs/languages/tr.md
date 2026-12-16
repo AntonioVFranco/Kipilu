@@ -10,9 +10,7 @@
 
 <p dir="ltr"><small>Android 11 veya üzeri gerekir.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases"><img src="../assets/download-tr.png" alt="Kipilu 1.0 (APK) indir" height="36"></a></p>
-
-<p align="center" dir="ltr">Herkese açık APK henüz yayımlanmadı.</p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-tr.png" alt="Kipilu 1.0 (APK) indir" height="36"></a></p>
 
 <h2 dir="ltr">Nasıl kullanılır?</h2>
 

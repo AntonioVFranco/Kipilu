@@ -10,9 +10,7 @@
 
 <p dir="ltr"><small>Android 11 या उसके बाद का वर्शन चाहिए।</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases"><img src="../assets/download-hi.png" alt="Kipilu 1.0 डाउनलोड करें" height="36"></a></p>
-
-<p align="center" dir="ltr">सार्वजनिक APK अभी उपलब्ध नहीं है।</p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-hi.png" alt="Kipilu 1.0 डाउनलोड करें" height="36"></a></p>
 
 <h2 dir="ltr">कैसे इस्तेमाल करें</h2>
 

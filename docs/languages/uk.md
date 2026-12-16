@@ -10,9 +10,7 @@
 
 <p dir="ltr"><small>Потрібна версія Android 11 або новіша.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases"><img src="../assets/download-uk.png" alt="Завантажити Kipilu 1.0 (APK)" height="36"></a></p>
-
-<p align="center" dir="ltr">Публічний APK ще недоступний.</p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-uk.png" alt="Завантажити Kipilu 1.0 (APK)" height="36"></a></p>
 
 <h2 dir="ltr">Як користуватися</h2>
 

@@ -10,9 +10,7 @@
 
 <p dir="ltr"><small>Richiede Android 11 o versioni successive.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases"><img src="../assets/download-it.png" alt="Scarica Kipilu 1.0" height="36"></a></p>
-
-<p align="center" dir="ltr">L’APK pubblico non è ancora disponibile.</p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-it.png" alt="Scarica Kipilu 1.0" height="36"></a></p>
 
 <h2 dir="ltr">Come usare Kipilu</h2>
 

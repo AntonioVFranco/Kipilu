@@ -10,9 +10,7 @@
 
 <p dir="ltr"><small>Android 11 以降が必要です。</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases"><img src="../assets/download-ja.png" alt="Kipilu 1.0（APK）をダウンロード" height="36"></a></p>
-
-<p align="center" dir="ltr">一般公開版の APK はまだ配布していません。</p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-ja.png" alt="Kipilu 1.0（APK）をダウンロード" height="36"></a></p>
 
 <h2 dir="ltr">使い方</h2>
 
