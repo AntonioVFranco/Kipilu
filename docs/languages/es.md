@@ -6,7 +6,7 @@
 
 <p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
-<p dir="ltr">Kipilu es un bloc de notas flotante para Android. Si encuentras una palabra que quieres guardar en Chrome u otra aplicación, cópiala y añádela a tu lista sin dejar de leer.</p>
+<p dir="ltr">Kipilu es un bloc de notas flotante para Android pensado para estudiar idiomas. Úsalo para ampliar tu vocabulario mientras lees en tu lengua materna o en otra que estés aprendiendo. Al terminar, toca <strong>Copiar todo</strong> para llevar la lista a otra aplicación o a un chat y crear allí tus tarjetas de estudio.</p>
 
 <p dir="ltr"><small>Requiere Android 11 o posterior.</small></p>
 
@@ -17,7 +17,7 @@
 <ol dir="ltr">
 <li>Descarga el APK desde GitHub Releases, ábrelo en Android y sigue las instrucciones de instalación.</li>
 <li>Abre Kipilu y permite que se muestre sobre otras aplicaciones. Así podrás abrir la burbuja sin salir de la app de lectura.</li>
-<li>Copia una palabra o expresión, toca la burbuja y pulsa <strong>Pegar</strong>. Cada entrada ocupa su propia línea, sin líneas vacías al principio ni al final.</li>
+<li>Después de copiar una palabra o frase en Chrome u otra aplicación, puedes volver a la lectura en tres toques: abre Kipilu desde la burbuja, toca <strong>Pegar</strong> y cierra el panel. Cada entrada queda en su propia línea.</li>
 <li>Toca el icono de ampliar para abrir el editor a pantalla completa. Usa el icono inverso para volver a la burbuja flotante.</li>
 <li>Pulsa <strong>Copiar todo</strong> para llevar la lista a un chat o a otra aplicación. La papelera borra toda la lista. Si la tocaste por error, usa <strong>Deshacer</strong> antes de cerrar la sesión.</li>
 </ol>
@@ -30,4 +30,4 @@
 
 <h2 dir="ltr">Tus notas</h2>
 
-<p dir="ltr">La lista se guarda en tu dispositivo entre sesiones, salvo que la borres. Kipilu lee el portapapeles cuando pulsas Pegar.</p>
+<p dir="ltr">Si cierras Kipilu por error, las palabras y frases guardadas seguirán en el dispositivo cuando vuelvas a abrirlo. La lista se conserva hasta que la borres. Kipilu lee el portapapeles cuando tocas Pegar.</p>

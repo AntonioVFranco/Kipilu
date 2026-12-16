@@ -6,7 +6,7 @@
 
 <p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
-<p dir="ltr">Kipilu ist ein schwebender Notizblock für Android. Wenn du in Chrome oder einer anderen App ein Wort findest, das du dir merken möchtest, kopiere es direkt in deine Liste, ohne den Lesefluss zu unterbrechen.</p>
+<p dir="ltr">Kipilu ist ein schwebender Notizblock für Android, der fürs Sprachenlernen gedacht ist. Damit erweiterst du deinen Wortschatz beim Lesen in deiner Muttersprache oder in einer Sprache, die du gerade lernst. Wenn du fertig bist, überträgst du die Liste mit <strong>Alles kopieren</strong> in eine andere App oder einen Chat und erstellst dort Lernkarten.</p>
 
 <p dir="ltr"><small>Erfordert Android 11 oder neuer.</small></p>
 
@@ -17,7 +17,7 @@
 <ol dir="ltr">
 <li>Lade die APK unter GitHub Releases herunter, öffne sie auf Android und folge den Installationshinweisen.</li>
 <li>Öffne Kipilu und erlaube die Anzeige über anderen Apps. Dann erscheint die schwebende Blase auch beim Lesen.</li>
-<li>Kopiere ein Wort oder einen Ausdruck, tippe auf die Blase und dann auf <strong>Einfügen</strong>. Jeder Eintrag erhält eine eigene Zeile, ohne Leerzeilen am Anfang oder Ende.</li>
+<li>Nachdem du in Chrome oder einer anderen App ein Wort oder einen Satz kopiert hast, reichen drei Berührungen, um weiterzulesen: Tippe auf die Blase, um Kipilu zu öffnen, dann auf <strong>Einfügen</strong> und schließlich auf das Symbol zum Schließen. Jeder Eintrag steht in einer eigenen Zeile.</li>
 <li>Das Symbol zum Vergrößern öffnet den Editor im Vollbild. Mit dem umgekehrten Symbol kehrst du zur schwebenden Blase zurück.</li>
 <li>Mit <strong>Alles kopieren</strong> übernimmst du die Liste in einen Chat oder eine andere App. Der Papierkorb leert die Liste. War das ein Versehen, tippe auf <strong>Rückgängig</strong>, bevor du die Sitzung beendest.</li>
 </ol>
@@ -30,4 +30,4 @@
 
 <h2 dir="ltr">Deine Notizen</h2>
 
-<p dir="ltr">Die Liste bleibt zwischen Sitzungen auf deinem Gerät, solange du sie nicht löschst. Kipilu liest die Zwischenablage, wenn du auf Einfügen tippst.</p>
+<p dir="ltr">Wenn du Kipilu aus Versehen schließt, findest du die gespeicherten Wörter und Sätze beim nächsten Öffnen auf deinem Gerät wieder. Die Liste bleibt erhalten, bis du sie löschst. Kipilu liest die Zwischenablage, wenn du auf Einfügen tippst.</p>

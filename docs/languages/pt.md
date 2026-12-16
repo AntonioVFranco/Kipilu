@@ -6,7 +6,7 @@
 
 <p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
-<p dir="ltr">Kipilu é um bloco de notas flutuante para Android. Quando encontrar uma palavra que quer guardar no Chrome ou em outro app, você pode copiá-la e adicionar à lista sem sair da leitura.</p>
+<p dir="ltr">Kipilu é um bloco de notas flutuante para Android, pensado para quem estuda idiomas. Use-o para ampliar seu vocabulário enquanto lê no seu idioma nativo ou em outro que está aprendendo. Ao terminar a leitura, use <strong>Copiar tudo</strong> para levar a lista a outro app ou conversa e montar seus flashcards por lá.</p>
 
 <p dir="ltr"><small>Requer Android 11 ou mais recente.</small></p>
 
@@ -17,7 +17,7 @@
 <ol dir="ltr">
 <li>Baixe o APK na seção Releases do GitHub, abra o arquivo no Android e siga as instruções de instalação.</li>
 <li>Abra o Kipilu e permita que ele seja exibido sobre outros apps. É essa permissão que faz a bolha aparecer por cima do app de leitura.</li>
-<li>Copie uma palavra ou expressão, toque na bolha e depois em <strong>Colar</strong>. Cada item entra em uma nova linha, sem linhas vazias no começo ou no fim.</li>
+<li>Depois de copiar uma palavra ou frase no Chrome ou em outro app, são três toques para retomar a leitura: toque na bolha para abrir o Kipilu, toque em <strong>Colar</strong> e feche o painel. Cada item fica em uma linha.</li>
 <li>Toque no ícone de expandir para abrir o editor em tela cheia. Use o ícone inverso para voltar à bolha flutuante.</li>
 <li>Toque em <strong>Copiar tudo</strong> para levar a lista a uma conversa ou a outro app. A lixeira apaga a lista. Se tocar nela por engano, use <strong>Desfazer</strong> antes de encerrar a sessão.</li>
 </ol>
@@ -30,4 +30,4 @@
 
 <h2 dir="ltr">Suas anotações</h2>
 
-<p dir="ltr">A lista fica no aparelho e continua lá quando você fecha o app, a menos que você a apague. O Kipilu lê a área de transferência quando você toca em Colar.</p>
+<p dir="ltr">Se você fechar o Kipilu sem querer, as palavras e frases salvas ainda estarão no aparelho quando você voltar. A lista fica guardada até você apagá-la. O Kipilu lê a área de transferência quando você toca em Colar.</p>

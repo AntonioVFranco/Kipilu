@@ -6,7 +6,7 @@
 
 <p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
-<p dir="ltr">Kipilu è un blocco note fluttuante per Android. Se trovi una parola da ricordare mentre leggi su Chrome o in un’altra app, copiala e aggiungila alla tua lista senza interrompere la lettura.</p>
+<p dir="ltr">Kipilu è un blocco note fluttuante per Android, pensato per lo studio delle lingue. Usalo per ampliare il tuo vocabolario mentre leggi nella tua lingua madre o in una lingua che stai imparando. Finita la lettura, tocca <strong>Copia tutto</strong> per portare l’elenco in un’altra app o in una chat e creare lì le tue flashcard.</p>
 
 <p dir="ltr"><small>Richiede Android 11 o versioni successive.</small></p>
 
@@ -17,7 +17,7 @@
 <ol dir="ltr">
 <li>Scarica l’APK da GitHub Releases, aprilo su Android e segui le istruzioni per l’installazione.</li>
 <li>Apri Kipilu e autorizzalo a mostrarsi sopra le altre app. La bolla può così comparire mentre leggi.</li>
-<li>Copia una parola o un’espressione, tocca la bolla e poi <strong>Incolla</strong>. Ogni voce va su una riga a sé, senza righe vuote all’inizio o alla fine.</li>
+<li>Dopo aver copiato una parola o una frase in Chrome o in un’altra app, bastano tre tocchi per tornare a leggere: tocca la bolla per aprire Kipilu, tocca <strong>Incolla</strong> e chiudi il pannello. Ogni voce va su una riga a sé.</li>
 <li>Tocca l’icona di espansione per aprire l’editor a tutto schermo. Con l’icona inversa torni alla bolla fluttuante.</li>
 <li>Tocca <strong>Copia tutto</strong> per portare l’elenco in una chat o in un’altra app. Il cestino svuota la lista. Se lo tocchi per sbaglio, usa <strong>Annulla</strong> prima di chiudere la sessione.</li>
 </ol>
@@ -30,4 +30,4 @@
 
 <h2 dir="ltr">Le tue note</h2>
 
-<p dir="ltr">La lista resta sul dispositivo anche quando chiudi l’app, a meno che tu non la elimini. Kipilu legge gli appunti quando tocchi Incolla.</p>
+<p dir="ltr">Se chiudi Kipilu per sbaglio, al prossimo avvio ritroverai sul dispositivo le parole e le frasi salvate. L’elenco resta finché non lo cancelli. Kipilu legge gli appunti quando tocchi Incolla.</p>

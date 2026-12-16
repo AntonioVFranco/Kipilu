@@ -6,7 +6,7 @@
 
 <p align="center"><img src="docs/assets/cover.png" alt="Kipilu" width="960"></p>
 
-<p dir="ltr">Kipilu is a floating notepad for Android. When you come across a word you want to keep in Chrome or another app, copy it and add it to your list without leaving what you’re reading.</p>
+<p dir="ltr">Kipilu is a floating notepad for Android designed for language study. Use it to build your vocabulary while reading in your native language or one you’re learning. When you finish reading, use <strong>Copy all</strong> to move the list to another app or chat and make flashcards there.</p>
 
 <p dir="ltr"><small>Requires Android 11 or later.</small></p>
 
@@ -17,7 +17,7 @@
 <ol dir="ltr">
 <li>Download the APK from GitHub Releases, open it on Android, and follow the installation prompts.</li>
 <li>Open Kipilu and allow it to display over other apps. That’s what lets the floating bubble appear over your reading app.</li>
-<li>Copy a word or phrase, tap the bubble, then tap <strong>Paste</strong>. Each new entry goes on its own line, with no blank lines at the beginning or end of the list.</li>
+<li>Once you’ve copied a word or phrase in Chrome or another app, it takes three taps to get back to reading: tap the bubble to open Kipilu, tap <strong>Paste</strong>, then close the panel. Each entry goes on its own line.</li>
 <li>Tap the expand icon for the full-screen editor. Tap the reverse icon to return to the floating bubble.</li>
 <li>Tap <strong>Copy all</strong> to take the list to a chat or another app. The trash icon clears the list. If you tapped it by mistake, use <strong>Undo</strong> before closing the session.</li>
 </ol>
@@ -30,4 +30,4 @@
 
 <h2 dir="ltr">Your notes</h2>
 
-<p dir="ltr">Kipilu keeps the list on your device between sessions unless you clear it. It reads the clipboard when you tap Paste.</p>
+<p dir="ltr">If you close Kipilu by accident, the words and phrases you saved will still be on your device the next time you open it. The list stays until you clear it. Kipilu reads the clipboard when you tap Paste.</p>

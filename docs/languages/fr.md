@@ -6,7 +6,7 @@
 
 <p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
-<p dir="ltr">Kipilu est un bloc-notes flottant pour Android. Si un mot vous intéresse pendant une lecture dans Chrome ou une autre application, copiez-le et ajoutez-le à votre liste sans quitter la page.</p>
+<p dir="ltr">Kipilu est un bloc-notes flottant pour Android, conçu pour l’apprentissage des langues. Il vous aide à enrichir votre vocabulaire en lisant dans votre langue maternelle ou dans une langue que vous apprenez. À la fin de votre lecture, utilisez <strong>Tout copier</strong> pour transférer la liste dans une autre application ou une conversation et y créer vos cartes de révision.</p>
 
 <p dir="ltr"><small>Nécessite Android 11 ou une version ultérieure.</small></p>
 
@@ -17,7 +17,7 @@
 <ol dir="ltr">
 <li>Téléchargez l’APK depuis GitHub Releases, ouvrez-le sur Android et suivez les instructions d’installation.</li>
 <li>Ouvrez Kipilu et autorisez son affichage par-dessus les autres applications. La bulle peut ainsi rester accessible pendant votre lecture.</li>
-<li>Copiez un mot ou une expression, touchez la bulle puis <strong>Coller</strong>. Chaque ajout figure sur sa propre ligne, sans ligne vide au début ni à la fin de la liste.</li>
+<li>Après avoir copié un mot ou une phrase dans Chrome ou une autre application, trois gestes suffisent pour reprendre votre lecture : touchez la bulle pour ouvrir Kipilu, appuyez sur <strong>Coller</strong>, puis fermez le panneau. Chaque entrée occupe sa propre ligne.</li>
 <li>Touchez l’icône d’agrandissement pour ouvrir l’éditeur en plein écran. L’icône inverse permet de revenir à la bulle flottante.</li>
 <li>Touchez <strong>Tout copier</strong> pour transférer la liste dans une conversation ou une autre application. La corbeille vide la liste. Si vous l’avez touchée par erreur, utilisez <strong>Annuler</strong> avant de fermer la session.</li>
 </ol>
@@ -30,4 +30,4 @@
 
 <h2 dir="ltr">Vos notes</h2>
 
-<p dir="ltr">La liste reste sur votre appareil entre les sessions, sauf si vous l’effacez. Kipilu lit le presse-papiers lorsque vous touchez Coller.</p>
+<p dir="ltr">Si vous fermez Kipilu par erreur, vous retrouverez les mots et phrases enregistrés sur votre appareil à la prochaine ouverture. La liste reste en place tant que vous ne l’effacez pas. Kipilu lit le presse-papiers lorsque vous appuyez sur Coller.</p>

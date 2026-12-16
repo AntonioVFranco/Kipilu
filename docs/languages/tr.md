@@ -6,7 +6,7 @@
 
 <p align="center"><img src="../assets/cover.png" alt="Kipilu" width="960"></p>
 
-<p dir="ltr">Kipilu, Android için ekranda yüzen bir not defteri. Chrome’da ya da başka bir uygulamada gözünüze çarpan bir kelimeyi veya ifadeyi, okuduğunuz yerden ayrılmadan kopyalayıp kaydedebilirsiniz.</p>
+<p dir="ltr">Kipilu, dil öğrenmek için tasarlanmış, Android’de ekran üzerinde açılan bir not defteri. Ana dilinizde ya da öğrenmekte olduğunuz bir dilde okurken kelime dağarcığınızı geliştirmek için kullanabilirsiniz. Okumayı bitirdiğinizde <strong>Tümünü kopyala</strong> ile listenizi başka bir uygulamaya veya sohbete taşıyıp orada kelime kartları hazırlayabilirsiniz.</p>
 
 <p dir="ltr"><small>Android 11 veya üzeri gerekir.</small></p>
 
@@ -17,7 +17,7 @@
 <ol dir="ltr">
 <li>APK dosyasını GitHub Releases’tan indirin, Android cihazınızda açın ve kurulum adımlarını izleyin.</li>
 <li>Kipilu’yu açın. Yüzen balonu kullanabilmek için uygulamaya diğer uygulamaların üzerinde görünme izni verin.</li>
-<li>Bir kelimeyi veya ifadeyi seçip kopyalayın. Yüzen balona, ardından “Yapıştır”a dokunun. Yapıştırdığınız her parça, araya boş satır eklenmeden listeye eklenir.</li>
+<li>Chrome’da ya da başka bir uygulamada bir kelimeyi veya ifadeyi kopyaladıktan sonra okumaya dönmek için üç dokunuş yeter: balona dokunup Kipilu’yu açın, <strong>Yapıştır</strong>’a dokunun ve paneli kapatın. Her kayıt ayrı bir satıra eklenir.</li>
 <li>Tam ekrana geçmek için genişletme simgesine, yüzen görünüme dönmek için küçültme simgesine dokunun.</li>
 <li>Listeyi istediğiniz yerde paylaşmak için “Tümünü kopyala”ya dokunun. Çöp kutusu simgesi listeyi temizler. Aynı oturum içinde “Geri al” ile listeyi geri getirebilirsiniz.</li>
 </ol>
@@ -30,4 +30,4 @@
 
 <h2 dir="ltr">Gizlilik</h2>
 
-<p dir="ltr">Notlar cihazınızda kalır. Siz temizlemediğiniz sürece uygulamayı kapatsanız da saklanır. Kipilu panoyu yalnızca “Yapıştır”a dokunduğunuzda okur.</p>
+<p dir="ltr">Kipilu’yu yanlışlıkla kapatırsanız kaydettiğiniz kelime ve ifadeler bir sonraki açılışta cihazınızda durur. Siz silene kadar liste saklanır. Kipilu, panoyu Yapıştır’a dokunduğunuzda okur.</p>
