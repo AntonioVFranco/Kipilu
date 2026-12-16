@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">笔记</string>
+    <string name="hint">输入或粘贴短语…</string>
+    <string name="paste">粘贴</string>
+    <string name="copy_all">全部复制</string>
+    <string name="copied">已复制。</string>
+    <string name="copy_error">无法复制笔记。</string>
+    <string name="blocked">没有可用的文本。请复制文本后重试。</string>
+    <string name="empty">请先复制一些文本。</string>
+    <string name="try_app">在 Kipilu 中尝试</string>
+    <string name="settings">设置</string>
+    <string name="back">返回笔记</string>
+    <string name="theme">外观</string>
+    <string name="system">跟随系统</string>
+    <string name="light">浅色</string>
+    <string name="dark">深色</string>
+    <string name="accent">强调色</string>
+    <string name="ink">靛蓝</string>
+    <string name="green">翡翠绿</string>
+    <string name="rose">玫瑰粉</string>
+    <string name="device">动态配色</string>
+    <string name="bubble">悬浮气泡</string>
+    <string name="active">Kipilu • 气泡已启用</string>
+    <string name="stop">停用气泡</string>
+    <string name="collapse">收起</string>
+    <string name="open">打开笔记</string>
+    <string name="switch_side">切换停靠侧</string>
+    <string name="denied">权限被拒绝。你仍可在这里使用编辑器。</string>
+    <string name="allow">请在 Android 设置中允许 Kipilu 显示在其他应用上层。</string>
+    <string name="failed">气泡不可用。请检查悬浮窗权限，或在这里使用编辑器。</string>
+    <string name="instructions">要在 Chrome 中使用气泡，请允许应用显示在其他应用上层。点按即可打开，拖动即可移动。如果 Android 阻止粘贴，请打开 Kipilu 并点按“粘贴”。</string>
+    <string name="delete_all">删除全部笔记</string>
+    <string name="undo">撤销</string>
+    <string name="language">语言</string>
+    <string name="open_fullscreen">全屏打开编辑器</string>
+    <string name="return_bubble">返回悬浮气泡</string>
+</resources>

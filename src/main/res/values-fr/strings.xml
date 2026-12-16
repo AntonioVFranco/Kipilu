@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Notes</string>
+    <string name="hint">Écrivez ou collez une phrase…</string>
+    <string name="paste">Coller</string>
+    <string name="copy_all">Tout copier</string>
+    <string name="copied">Copié.</string>
+    <string name="copy_error">Impossible de copier la note.</string>
+    <string name="blocked">Aucun texte disponible. Copiez du texte et réessayez.</string>
+    <string name="empty">Copiez d’abord du texte.</string>
+    <string name="try_app">Essayer dans Kipilu</string>
+    <string name="settings">Paramètres</string>
+    <string name="back">Retour aux notes</string>
+    <string name="theme">Apparence</string>
+    <string name="system">Système</string>
+    <string name="light">Clair</string>
+    <string name="dark">Sombre</string>
+    <string name="accent">Couleur d’accentuation</string>
+    <string name="ink">Indigo</string>
+    <string name="green">Jade</string>
+    <string name="rose">Rose</string>
+    <string name="device">Couleur dynamique</string>
+    <string name="bubble">Bulle flottante</string>
+    <string name="active">Kipilu • Bulle active</string>
+    <string name="stop">Arrêter la bulle</string>
+    <string name="collapse">Réduire</string>
+    <string name="open">Ouvrir les notes</string>
+    <string name="switch_side">Changer de côté</string>
+    <string name="denied">Autorisation refusée. Vous pouvez toujours utiliser l’éditeur ici.</string>
+    <string name="allow">Dans les paramètres Android, autorisez Kipilu à se superposer aux autres applications.</string>
+    <string name="failed">Bulle indisponible. Vérifiez l’autorisation de superposition ou utilisez l’éditeur ici.</string>
+    <string name="instructions">Autorisez la superposition aux autres applications pour utiliser la bulle dans Chrome. Touchez-la pour l’ouvrir ou faites-la glisser pour la déplacer. Si Android bloque le collage, ouvrez Kipilu et touchez Coller.</string>
+    <string name="delete_all">Supprimer toutes les notes</string>
+    <string name="undo">Annuler</string>
+    <string name="language">Langue</string>
+    <string name="open_fullscreen">Ouvrir l’éditeur en plein écran</string>
+    <string name="return_bubble">Revenir à la bulle flottante</string>
+</resources>

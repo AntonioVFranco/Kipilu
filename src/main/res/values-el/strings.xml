@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Σημειώσεις</string>
+    <string name="hint">Γράψτε ή επικολλήστε μια φράση…</string>
+    <string name="paste">Επικόλληση</string>
+    <string name="copy_all">Αντιγραφή όλων</string>
+    <string name="copied">Αντιγράφηκε.</string>
+    <string name="copy_error">Αδυναμία αντιγραφής της σημείωσης.</string>
+    <string name="blocked">Δεν υπάρχει διαθέσιμο κείμενο. Αντιγράψτε κείμενο και δοκιμάστε ξανά.</string>
+    <string name="empty">Αντιγράψτε πρώτα κείμενο.</string>
+    <string name="try_app">Δοκιμή στο Kipilu</string>
+    <string name="settings">Ρυθμίσεις</string>
+    <string name="back">Επιστροφή στις σημειώσεις</string>
+    <string name="theme">Εμφάνιση</string>
+    <string name="system">Σύστημα</string>
+    <string name="light">Φωτεινό</string>
+    <string name="dark">Σκούρο</string>
+    <string name="accent">Χρώμα έμφασης</string>
+    <string name="ink">Λουλακί</string>
+    <string name="green">Πράσινο του νεφρίτη</string>
+    <string name="rose">Ροζ</string>
+    <string name="device">Δυναμικό χρώμα</string>
+    <string name="bubble">Αιωρούμενη φυσαλίδα</string>
+    <string name="active">Kipilu • Ενεργή φυσαλίδα</string>
+    <string name="stop">Διακοπή φυσαλίδας</string>
+    <string name="collapse">Σύμπτυξη</string>
+    <string name="open">Άνοιγμα σημειώσεων</string>
+    <string name="switch_side">Αλλαγή πλευράς</string>
+    <string name="denied">Η άδεια απορρίφθηκε. Μπορείτε να συνεχίσετε να γράφετε εδώ.</string>
+    <string name="allow">Στις ρυθμίσεις Android, επιτρέψτε στο Kipilu να εμφανίζεται πάνω από άλλες εφαρμογές.</string>
+    <string name="failed">Η φυσαλίδα δεν είναι διαθέσιμη. Ελέγξτε την άδεια επικάλυψης ή γράψτε εδώ.</string>
+    <string name="instructions">Επιτρέψτε την εμφάνιση πάνω από άλλες εφαρμογές για χρήση της φυσαλίδας στο Chrome. Πατήστε για άνοιγμα ή σύρετε για μετακίνηση. Αν το Android εμποδίζει την επικόλληση, ανοίξτε το Kipilu και πατήστε Επικόλληση.</string>
+    <string name="delete_all">Διαγραφή όλων των σημειώσεων</string>
+    <string name="undo">Αναίρεση</string>
+    <string name="language">Γλώσσα</string>
+    <string name="open_fullscreen">Άνοιγμα επεξεργαστή σε πλήρη οθόνη</string>
+    <string name="return_bubble">Επιστροφή στην αιωρούμενη φυσαλίδα</string>
+</resources>

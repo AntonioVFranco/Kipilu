@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Notas</string>
+    <string name="hint">Escribe o pega una frase…</string>
+    <string name="paste">Pegar</string>
+    <string name="copy_all">Copiar todo</string>
+    <string name="copied">Copiado.</string>
+    <string name="copy_error">No se pudo copiar la nota.</string>
+    <string name="blocked">No hay texto disponible. Copia texto e inténtalo de nuevo.</string>
+    <string name="empty">Primero copia un texto.</string>
+    <string name="try_app">Probar en Kipilu</string>
+    <string name="settings">Ajustes</string>
+    <string name="back">Volver a las notas</string>
+    <string name="theme">Apariencia</string>
+    <string name="system">Sistema</string>
+    <string name="light">Claro</string>
+    <string name="dark">Oscuro</string>
+    <string name="accent">Color de énfasis</string>
+    <string name="ink">Índigo</string>
+    <string name="green">Jade</string>
+    <string name="rose">Rosa</string>
+    <string name="device">Color dinámico</string>
+    <string name="bubble">Burbuja flotante</string>
+    <string name="active">Kipilu • Burbuja activa</string>
+    <string name="stop">Detener burbuja</string>
+    <string name="collapse">Contraer</string>
+    <string name="open">Abrir notas</string>
+    <string name="switch_side">Cambiar de lado</string>
+    <string name="denied">Permiso denegado. Puedes seguir usando el editor aquí.</string>
+    <string name="allow">Permite que Kipilu se muestre sobre otras aplicaciones en los ajustes de Android.</string>
+    <string name="failed">Burbuja no disponible. Revisa el permiso de superposición o usa el editor aquí.</string>
+    <string name="instructions">Permite que la burbuja se muestre sobre otras aplicaciones para usarla en Chrome. Tócala para abrirla o arrástrala para moverla. Si Android impide pegar, abre Kipilu y toca Pegar.</string>
+    <string name="delete_all">Eliminar todas las notas</string>
+    <string name="undo">Deshacer</string>
+    <string name="language">Idioma</string>
+    <string name="open_fullscreen">Abrir el editor a pantalla completa</string>
+    <string name="return_bubble">Volver a la burbuja flotante</string>
+</resources>

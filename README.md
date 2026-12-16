@@ -31,3 +31,7 @@
 <h2 dir="ltr">Your notes</h2>
 
 <p dir="ltr">If you close Kipilu by accident, the words and phrases you saved will still be on your device the next time you open it. The list stays until you clear it. Kipilu reads the clipboard when you tap Paste.</p>
+
+<h2 dir="ltr">Source code</h2>
+
+<p dir="ltr">Kipilu 1.0 is open source under the <a href="LICENSE">MIT License</a>. See <a href="BUILDING.md">Building Kipilu</a> to compile the app or run its tests, and <a href="THIRD-PARTY-NOTICES.md">Third-party notices</a> for component licenses.</p>

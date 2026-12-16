@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Notas</string>
+    <string name="hint">Escreva ou cole um trecho…</string>
+    <string name="paste">Colar</string>
+    <string name="copy_all">Copiar tudo</string>
+    <string name="copied">Copiado.</string>
+    <string name="copy_error">Não foi possível copiar a nota.</string>
+    <string name="blocked">Texto indisponível. Copie um texto e tente de novo.</string>
+    <string name="empty">Copie um texto primeiro.</string>
+    <string name="try_app">Tentar no Kipilu</string>
+    <string name="settings">Configurações</string>
+    <string name="back">Voltar às notas</string>
+    <string name="theme">Aparência</string>
+    <string name="system">Sistema</string>
+    <string name="light">Claro</string>
+    <string name="dark">Escuro</string>
+    <string name="accent">Cor de destaque</string>
+    <string name="ink">Índigo</string>
+    <string name="green">Jade</string>
+    <string name="rose">Rosa</string>
+    <string name="device">Cor dinâmica</string>
+    <string name="bubble">Bolha flutuante</string>
+    <string name="active">Kipilu • Bolha ativa</string>
+    <string name="stop">Parar bolha</string>
+    <string name="collapse">Recolher</string>
+    <string name="open">Abrir notas</string>
+    <string name="switch_side">Mudar de lado</string>
+    <string name="denied">Permissão negada. Você ainda pode usar o editor aqui.</string>
+    <string name="allow">Permita que o Kipilu apareça sobre outros apps nas configurações do Android.</string>
+    <string name="failed">Bolha indisponível. Verifique a permissão de sobreposição ou use o editor aqui.</string>
+    <string name="instructions">Permita a exibição sobre outros apps para usar a bolha no Chrome. Toque para abrir ou arraste para mover. Se o Android bloquear a colagem, abra o Kipilu e toque em Colar.</string>
+    <string name="delete_all">Excluir todas as notas</string>
+    <string name="undo">Desfazer</string>
+    <string name="language">Idioma</string>
+    <string name="open_fullscreen">Abrir editor em tela cheia</string>
+    <string name="return_bubble">Voltar à bolha flutuante</string>
+</resources>

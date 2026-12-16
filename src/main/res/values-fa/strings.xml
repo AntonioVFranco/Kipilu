@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">یادداشت‌ها</string>
+    <string name="hint">عبارتی بنویسید یا جای‌گذاری کنید…</string>
+    <string name="paste">جای‌گذاری</string>
+    <string name="copy_all">کپی همه</string>
+    <string name="copied">کپی شد.</string>
+    <string name="copy_error">کپی یادداشت ممکن نشد.</string>
+    <string name="blocked">متنی در دسترس نیست. متنی کپی کنید و دوباره امتحان کنید.</string>
+    <string name="empty">ابتدا متنی کپی کنید.</string>
+    <string name="try_app">در Kipilu امتحان کنید</string>
+    <string name="settings">تنظیمات</string>
+    <string name="back">بازگشت به یادداشت‌ها</string>
+    <string name="theme">ظاهر</string>
+    <string name="system">سیستم</string>
+    <string name="light">روشن</string>
+    <string name="dark">تیره</string>
+    <string name="accent">رنگ تأکیدی</string>
+    <string name="ink">نیلی</string>
+    <string name="green">یشمی</string>
+    <string name="rose">صورتی</string>
+    <string name="device">رنگ پویا</string>
+    <string name="bubble">حباب شناور</string>
+    <string name="active">Kipilu • حباب فعال است</string>
+    <string name="stop">توقف حباب</string>
+    <string name="collapse">جمع کردن</string>
+    <string name="open">باز کردن یادداشت‌ها</string>
+    <string name="switch_side">تغییر سمت</string>
+    <string name="denied">مجوز داده نشد. همچنان می‌توانید از ویرایشگر اینجا استفاده کنید.</string>
+    <string name="allow">در تنظیمات Android به Kipilu اجازه دهید روی برنامه‌های دیگر نمایش داده شود.</string>
+    <string name="failed">حباب در دسترس نیست. مجوز نمایش روی برنامه‌های دیگر را بررسی کنید یا اینجا بنویسید.</string>
+    <string name="instructions">برای استفاده از حباب در Chrome مجوز نمایش روی برنامه‌های دیگر را بدهید. برای باز کردن ضربه بزنید و برای جابه‌جایی بکشید. اگر Android مانع جای‌گذاری شد، Kipilu را باز کنید و روی «جای‌گذاری» بزنید.</string>
+    <string name="delete_all">حذف همه یادداشت‌ها</string>
+    <string name="undo">واگرد</string>
+    <string name="language">زبان</string>
+    <string name="open_fullscreen">باز کردن ویرایشگر در حالت تمام‌صفحه</string>
+    <string name="return_bubble">بازگشت به حباب شناور</string>
+</resources>

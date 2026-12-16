@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">메모</string>
+    <string name="hint">문구를 입력하거나 붙여넣으세요…</string>
+    <string name="paste">붙여넣기</string>
+    <string name="copy_all">모두 복사</string>
+    <string name="copied">복사했습니다.</string>
+    <string name="copy_error">메모를 복사할 수 없습니다.</string>
+    <string name="blocked">사용 가능한 텍스트가 없습니다. 텍스트를 복사한 후 다시 시도하세요.</string>
+    <string name="empty">먼저 텍스트를 복사하세요.</string>
+    <string name="try_app">Kipilu에서 시도</string>
+    <string name="settings">설정</string>
+    <string name="back">메모로 돌아가기</string>
+    <string name="theme">화면 모드</string>
+    <string name="system">시스템 설정</string>
+    <string name="light">라이트</string>
+    <string name="dark">다크</string>
+    <string name="accent">강조 색상</string>
+    <string name="ink">남색</string>
+    <string name="green">비취색</string>
+    <string name="rose">장미색</string>
+    <string name="device">다이내믹 색상</string>
+    <string name="bubble">플로팅 버블</string>
+    <string name="active">Kipilu • 버블 사용 중</string>
+    <string name="stop">버블 중지</string>
+    <string name="collapse">접기</string>
+    <string name="open">메모 열기</string>
+    <string name="switch_side">반대쪽으로 이동</string>
+    <string name="denied">권한이 거부되었습니다. 여기에서 계속 편집할 수 있습니다.</string>
+    <string name="allow">Android 설정에서 Kipilu가 다른 앱 위에 표시되도록 허용하세요.</string>
+    <string name="failed">버블을 사용할 수 없습니다. 다른 앱 위에 표시 권한을 확인하거나 여기에서 편집하세요.</string>
+    <string name="instructions">Chrome에서 버블을 사용하려면 다른 앱 위에 표시를 허용하세요. 탭하여 열거나 드래그하여 이동하세요. Android에서 붙여넣기를 차단하면 Kipilu를 열고 붙여넣기를 탭하세요.</string>
+    <string name="delete_all">모든 메모 삭제</string>
+    <string name="undo">실행 취소</string>
+    <string name="language">언어</string>
+    <string name="open_fullscreen">전체 화면으로 편집기 열기</string>
+    <string name="return_bubble">플로팅 버블로 돌아가기</string>
+</resources>

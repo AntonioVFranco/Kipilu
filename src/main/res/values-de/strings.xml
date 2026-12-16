@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Notizen</string>
+    <string name="hint">Text schreiben oder einfügen…</string>
+    <string name="paste">Einfügen</string>
+    <string name="copy_all">Alles kopieren</string>
+    <string name="copied">Kopiert.</string>
+    <string name="copy_error">Notiz konnte nicht kopiert werden.</string>
+    <string name="blocked">Kein Text verfügbar. Kopiere Text und versuche es erneut.</string>
+    <string name="empty">Kopiere zuerst einen Text.</string>
+    <string name="try_app">In Kipilu versuchen</string>
+    <string name="settings">Einstellungen</string>
+    <string name="back">Zurück zu den Notizen</string>
+    <string name="theme">Darstellung</string>
+    <string name="system">System</string>
+    <string name="light">Hell</string>
+    <string name="dark">Dunkel</string>
+    <string name="accent">Akzentfarbe</string>
+    <string name="ink">Indigo</string>
+    <string name="green">Jadegrün</string>
+    <string name="rose">Rosa</string>
+    <string name="device">Dynamische Farbe</string>
+    <string name="bubble">Schwebende Blase</string>
+    <string name="active">Kipilu • Blase aktiv</string>
+    <string name="stop">Blase deaktivieren</string>
+    <string name="collapse">Einklappen</string>
+    <string name="open">Notizen öffnen</string>
+    <string name="switch_side">Seite wechseln</string>
+    <string name="denied">Berechtigung abgelehnt. Du kannst den Editor hier weiter nutzen.</string>
+    <string name="allow">Erlaube Kipilu in den Android-Einstellungen die Anzeige über anderen Apps.</string>
+    <string name="failed">Blase nicht verfügbar. Prüfe die Berechtigung oder nutze den Editor hier.</string>
+    <string name="instructions">Erlaube die Anzeige über anderen Apps, um die Blase in Chrome zu nutzen. Tippe zum Öffnen oder ziehe die Blase zum Verschieben. Wenn Android das Einfügen blockiert, öffne Kipilu und tippe auf Einfügen.</string>
+    <string name="delete_all">Alle Notizen löschen</string>
+    <string name="undo">Rückgängig</string>
+    <string name="language">Sprache</string>
+    <string name="open_fullscreen">Editor im Vollbild öffnen</string>
+    <string name="return_bubble">Zur schwebenden Blase zurückkehren</string>
+</resources>

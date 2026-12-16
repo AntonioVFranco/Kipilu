@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name" translatable="false">Kipilu</string>
+    <string name="notes">Notes</string>
+    <string name="hint">Write or paste a phrase…</string>
+    <string name="paste">Paste</string>
+    <string name="copy_all">Copy all</string>
+    <string name="copied">Copied.</string>
+    <string name="copy_error">Couldn’t copy the note.</string>
+    <string name="blocked">No text available. Copy some text and try again.</string>
+    <string name="empty">Please copy some text first.</string>
+    <string name="try_app">Try in Kipilu</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back to notes</string>
+    <string name="theme">Appearance</string>
+    <string name="system">System</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="accent">Accent color</string>
+    <string name="ink">Indigo</string>
+    <string name="green">Jade</string>
+    <string name="rose">Rose</string>
+    <string name="device">Dynamic color</string>
+    <string name="bubble">Floating bubble</string>
+    <string name="active">Kipilu • Bubble active</string>
+    <string name="stop">Stop bubble</string>
+    <string name="collapse">Collapse</string>
+    <string name="open">Open notes</string>
+    <string name="switch_side">Switch sides</string>
+    <string name="denied">Permission declined. You can still use the editor here.</string>
+    <string name="allow">Allow Kipilu to display over other apps in Android settings.</string>
+    <string name="failed">Bubble unavailable. Check overlay permission or use the editor here.</string>
+    <string name="instructions">Allow display over other apps to use the bubble in Chrome. Tap to open, or drag to move. If Android blocks pasting, open Kipilu and tap Paste.</string>
+    <string name="delete_all">Delete all notes</string>
+    <string name="undo">Undo</string>
+    <string name="language">Language</string>
+    <string name="open_fullscreen">Open full-screen editor</string>
+    <string name="return_bubble">Return to floating bubble</string>
+</resources>

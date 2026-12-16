@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">メモ</string>
+    <string name="hint">フレーズを入力または貼り付け…</string>
+    <string name="paste">貼り付け</string>
+    <string name="copy_all">すべてコピー</string>
+    <string name="copied">コピーしました。</string>
+    <string name="copy_error">メモをコピーできませんでした。</string>
+    <string name="blocked">テキストがありません。テキストをコピーして再試行してください。</string>
+    <string name="empty">先にテキストをコピーしてください。</string>
+    <string name="try_app">Kipilu で試す</string>
+    <string name="settings">設定</string>
+    <string name="back">メモに戻る</string>
+    <string name="theme">外観</string>
+    <string name="system">システムに合わせる</string>
+    <string name="light">ライト</string>
+    <string name="dark">ダーク</string>
+    <string name="accent">アクセントカラー</string>
+    <string name="ink">インディゴ</string>
+    <string name="green">ヒスイ色</string>
+    <string name="rose">ローズ</string>
+    <string name="device">ダイナミックカラー</string>
+    <string name="bubble">フローティングバブル</string>
+    <string name="active">Kipilu • バブルが有効です</string>
+    <string name="stop">バブルを停止</string>
+    <string name="collapse">折りたたむ</string>
+    <string name="open">メモを開く</string>
+    <string name="switch_side">左右を切り替える</string>
+    <string name="denied">許可されませんでした。ここで引き続き編集できます。</string>
+    <string name="allow">Android の設定で Kipilu に他のアプリの上に表示する権限を許可してください。</string>
+    <string name="failed">バブルを使えません。他のアプリの上に表示する権限を確認するか、ここで編集してください。</string>
+    <string name="instructions">Chrome でバブルを使うには、他のアプリの上に表示することを許可してください。タップして開くか、ドラッグして移動します。Android で貼り付けが制限された場合は、Kipilu を開き、「貼り付け」をタップしてください。</string>
+    <string name="delete_all">メモをすべて削除</string>
+    <string name="undo">元に戻す</string>
+    <string name="language">言語</string>
+    <string name="open_fullscreen">エディタを全画面で開く</string>
+    <string name="return_bubble">フローティングバブルに戻る</string>
+</resources>

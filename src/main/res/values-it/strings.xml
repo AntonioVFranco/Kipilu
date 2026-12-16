@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Note</string>
+    <string name="hint">Scrivi o incolla una frase…</string>
+    <string name="paste">Incolla</string>
+    <string name="copy_all">Copia tutto</string>
+    <string name="copied">Copiato.</string>
+    <string name="copy_error">Impossibile copiare la nota.</string>
+    <string name="blocked">Testo non disponibile. Copia del testo e riprova.</string>
+    <string name="empty">Prima copia del testo.</string>
+    <string name="try_app">Prova in Kipilu</string>
+    <string name="settings">Impostazioni</string>
+    <string name="back">Torna alle note</string>
+    <string name="theme">Aspetto</string>
+    <string name="system">Sistema</string>
+    <string name="light">Chiaro</string>
+    <string name="dark">Scuro</string>
+    <string name="accent">Colore principale</string>
+    <string name="ink">Indaco</string>
+    <string name="green">Giada</string>
+    <string name="rose">Rosa</string>
+    <string name="device">Colore dinamico</string>
+    <string name="bubble">Bolla mobile</string>
+    <string name="active">Kipilu • Bolla attiva</string>
+    <string name="stop">Disattiva bolla</string>
+    <string name="collapse">Riduci</string>
+    <string name="open">Apri note</string>
+    <string name="switch_side">Cambia lato</string>
+    <string name="denied">Autorizzazione negata. Puoi continuare a usare l’editor qui.</string>
+    <string name="allow">Consenti a Kipilu di apparire sopra le altre app nelle impostazioni di Android.</string>
+    <string name="failed">Bolla non disponibile. Controlla il permesso di sovrapposizione o usa l’editor qui.</string>
+    <string name="instructions">Consenti la visualizzazione sopra le altre app per usare la bolla in Chrome. Tocca per aprirla o trascina per spostarla. Se Android impedisce di incollare, apri Kipilu e tocca Incolla.</string>
+    <string name="delete_all">Elimina tutte le note</string>
+    <string name="undo">Annulla</string>
+    <string name="language">Lingua</string>
+    <string name="open_fullscreen">Apri l’editor a schermo intero</string>
+    <string name="return_bubble">Torna alla bolla mobile</string>
+</resources>

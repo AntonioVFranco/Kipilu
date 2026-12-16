@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Нотатки</string>
+    <string name="hint">Введіть або вставте фразу…</string>
+    <string name="paste">Вставити</string>
+    <string name="copy_all">Копіювати все</string>
+    <string name="copied">Скопійовано.</string>
+    <string name="copy_error">Не вдалося скопіювати нотатку.</string>
+    <string name="blocked">Текст недоступний. Скопіюйте текст і спробуйте ще раз.</string>
+    <string name="empty">Спочатку скопіюйте текст.</string>
+    <string name="try_app">Спробувати в Kipilu</string>
+    <string name="settings">Налаштування</string>
+    <string name="back">Назад до нотаток</string>
+    <string name="theme">Оформлення</string>
+    <string name="system">Як у системі</string>
+    <string name="light">Світле</string>
+    <string name="dark">Темне</string>
+    <string name="accent">Колір акценту</string>
+    <string name="ink">Індиго</string>
+    <string name="green">Нефритовий</string>
+    <string name="rose">Рожевий</string>
+    <string name="device">Динамічний колір</string>
+    <string name="bubble">Рухома бульбашка</string>
+    <string name="active">Kipilu • Бульбашка активна</string>
+    <string name="stop">Вимкнути бульбашку</string>
+    <string name="collapse">Згорнути</string>
+    <string name="open">Відкрити нотатки</string>
+    <string name="switch_side">Змінити бік</string>
+    <string name="denied">Дозвіл відхилено. Ви й далі можете користуватися редактором тут.</string>
+    <string name="allow">Дозвольте Kipilu показ поверх інших додатків у налаштуваннях Android.</string>
+    <string name="failed">Бульбашка недоступна. Перевірте дозвіл на показ поверх інших додатків або скористайтеся редактором тут.</string>
+    <string name="instructions">Щоб користуватися бульбашкою в Chrome, дозвольте показ поверх інших додатків. Торкніться, щоб відкрити, або перетягніть, щоб перемістити. Якщо Android блокує вставлення, відкрийте Kipilu і натисніть «Вставити».</string>
+    <string name="delete_all">Видалити всі нотатки</string>
+    <string name="undo">Скасувати</string>
+    <string name="language">Мова</string>
+    <string name="open_fullscreen">Відкрити редактор на весь екран</string>
+    <string name="return_bubble">Повернутися до рухомої бульбашки</string>
+</resources>

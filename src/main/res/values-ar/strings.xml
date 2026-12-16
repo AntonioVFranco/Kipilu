@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">الملاحظات</string>
+    <string name="hint">اكتب عبارة أو الصقها…</string>
+    <string name="paste">لصق</string>
+    <string name="copy_all">نسخ الكل</string>
+    <string name="copied">تم النسخ.</string>
+    <string name="copy_error">تعذّر نسخ الملاحظة.</string>
+    <string name="blocked">لا يوجد نص متاح. انسخ نصًا وحاول مجددًا.</string>
+    <string name="empty">انسخ بعض النص أولًا.</string>
+    <string name="try_app">جرّب في Kipilu</string>
+    <string name="settings">الإعدادات</string>
+    <string name="back">العودة إلى الملاحظات</string>
+    <string name="theme">المظهر</string>
+    <string name="system">النظام</string>
+    <string name="light">فاتح</string>
+    <string name="dark">داكن</string>
+    <string name="accent">لون التمييز</string>
+    <string name="ink">نيلي</string>
+    <string name="green">أخضر يشمي</string>
+    <string name="rose">وردي</string>
+    <string name="device">لون ديناميكي</string>
+    <string name="bubble">الفقاعة العائمة</string>
+    <string name="active">Kipilu • الفقاعة نشطة</string>
+    <string name="stop">إيقاف الفقاعة</string>
+    <string name="collapse">طيّ</string>
+    <string name="open">فتح الملاحظات</string>
+    <string name="switch_side">تبديل الجانب</string>
+    <string name="denied">رُفض الإذن. لا يزال بإمكانك استخدام المحرّر هنا.</string>
+    <string name="allow">اسمح لتطبيق Kipilu بالظهور فوق التطبيقات الأخرى في إعدادات Android.</string>
+    <string name="failed">الفقاعة غير متاحة. تحقّق من إذن الظهور فوق التطبيقات الأخرى أو استخدم المحرّر هنا.</string>
+    <string name="instructions">اسمح بالظهور فوق التطبيقات الأخرى لاستخدام الفقاعة في Chrome. انقر لفتحها أو اسحبها لتحريكها. إذا منع Android اللصق، فافتح Kipilu وانقر على «لصق».</string>
+    <string name="delete_all">حذف كل الملاحظات</string>
+    <string name="undo">تراجع</string>
+    <string name="language">اللغة</string>
+    <string name="open_fullscreen">فتح المحرّر بملء الشاشة</string>
+    <string name="return_bubble">العودة إلى الفقاعة العائمة</string>
+</resources>

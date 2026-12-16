@@ -1,0 +1,37 @@
+<resources>
+    <string name="notes">Notlar</string>
+    <string name="hint">Bir ifade yazın veya yapıştırın…</string>
+    <string name="paste">Yapıştır</string>
+    <string name="copy_all">Tümünü kopyala</string>
+    <string name="copied">Kopyalandı.</string>
+    <string name="copy_error">Not kopyalanamadı.</string>
+    <string name="blocked">Metin yok. Metin kopyalayıp tekrar deneyin.</string>
+    <string name="empty">Önce metin kopyalayın.</string>
+    <string name="try_app">Kipilu’ta dene</string>
+    <string name="settings">Ayarlar</string>
+    <string name="back">Notlara dön</string>
+    <string name="theme">Görünüm</string>
+    <string name="system">Sistem</string>
+    <string name="light">Açık</string>
+    <string name="dark">Koyu</string>
+    <string name="accent">Vurgu rengi</string>
+    <string name="ink">Çivit mavisi</string>
+    <string name="green">Yeşim</string>
+    <string name="rose">Pembe</string>
+    <string name="device">Dinamik renk</string>
+    <string name="bubble">Yüzen baloncuk</string>
+    <string name="active">Kipilu • Baloncuk etkin</string>
+    <string name="stop">Baloncuğu durdur</string>
+    <string name="collapse">Daralt</string>
+    <string name="open">Notları aç</string>
+    <string name="switch_side">Taraf değiştir</string>
+    <string name="denied">İzin reddedildi. Buradaki düzenleyiciyi kullanmaya devam edebilirsiniz.</string>
+    <string name="allow">Android ayarlarında Kipilu’un diğer uygulamaların üzerinde görünmesine izin verin.</string>
+    <string name="failed">Baloncuk kullanılamıyor. İzni kontrol edin veya buradaki düzenleyiciyi kullanın.</string>
+    <string name="instructions">Baloncuğu Chrome’da kullanmak için diğer uygulamaların üzerinde görünmesine izin verin. Açmak için dokunun, taşımak için sürükleyin. Android yapıştırmayı engellerse Kipilu’u açıp Yapıştır’a dokunun.</string>
+    <string name="delete_all">Tüm notları sil</string>
+    <string name="undo">Geri al</string>
+    <string name="language">Dil</string>
+    <string name="open_fullscreen">Düzenleyiciyi tam ekran aç</string>
+    <string name="return_bubble">Yüzen baloncuğa dön</string>
+</resources>
