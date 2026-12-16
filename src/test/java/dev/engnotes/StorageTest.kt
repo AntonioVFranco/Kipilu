@@ -50,6 +50,22 @@ class StorageTest {
         assertEquals(setOf("tag"),context.getSharedPreferences("language",0).all.keys)
     }
 
+    @Test fun coldStartReadsCode6PreferencesWithoutRewriting() {
+        val context = RuntimeEnvironment.getApplication().createDeviceProtectedStorageContext()
+        val text = "  café 🌿\n\nواژه\t\ncafé 🌿\n"
+        val notes = context.getSharedPreferences("private", 0)
+        val language = context.getSharedPreferences("language", 0)
+        assertTrue(notes.edit().clear().putString("note", text).putString("mode", "DARK")
+            .putString("accent", "ROSE").commit())
+        assertTrue(language.edit().clear().putString("tag", "fa").commit())
+        val before = notes.all.toMap() to language.all.toMap()
+        val fresh = Instrumentation.newApplication(NotesApp::class.java, context) as NotesApp
+        fresh.onCreate()
+        assertEquals(Note(text, Mode.DARK, Accent.ROSE), fresh.note)
+        assertEquals(Language.FA, fresh.language)
+        assertEquals(before, notes.all.toMap() to language.all.toMap())
+    }
+
     @Test fun latestOnlyAndLosslessJoins() {
         val app = RuntimeEnvironment.getApplication() as NotesApp
         for ((old,newer,joined) in listOf(

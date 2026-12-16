@@ -64,7 +64,13 @@ class IconTest {
             assertEquals(0,Color.alpha(bitmap.getPixel(0,0)))
             assertEquals(255,Color.alpha(bitmap.getPixel(size/2,size/2)))
             fun sample(x: Int, y: Int) = bitmap.getPixel(x*size/48,y*size/48)
-            assertTrue(Color.red(sample(24,2)) > 246) // white margin
+            // All four sides retain the lilac halo at both mask sizes.
+            for (edgePixel in listOf(sample(24,2), sample(24,45), sample(2,24), sample(45,24))) {
+                assertEquals(255, Color.alpha(edgePixel))
+                assertTrue(Color.blue(edgePixel) > 235)
+                assertTrue(Color.red(edgePixel) > Color.green(edgePixel) + 15)
+                assertTrue(Color.blue(edgePixel) > Color.red(edgePixel) + 15)
+            }
             // Two plum eyes, pink smile, lilac body and mint tuft must survive both masks.
             fun hasColor(xs: IntRange, ys: IntRange, match: (Int,Int,Int) -> Boolean) =
                 xs.any { x -> ys.any { y ->
@@ -133,9 +139,16 @@ class IconTest {
             var ink = 0
             for (x in 0 until 432) for (y in 0 until 432) {
                 val pixel = bitmap.getPixel(x,y)
-                // The approved PNG is on white. Exclude white padding and the faint shadow fringe.
-                val visible = Color.alpha(pixel) > 127 &&
-                    (it === icon.monochrome || minOf(Color.red(pixel), Color.green(pixel), Color.blue(pixel)) < 235)
+                // The outer 18dp on each side is overscan. Only the background
+                // gradient may extend past the central 66dp safe circle.
+                val r = Color.red(pixel)
+                val g = Color.green(pixel)
+                val b = Color.blue(pixel)
+                // Measure the outer halo separately from the pale cloud. At xxxhdpi
+                // its RGB ranges are 167..213, 115..179 and 249..252 before filtering.
+                val halo = b >= 247 && r in 164..216 && g in 111..182 && r > g + 29 && b > g + 68
+                if (it === icon.foreground) assertEquals(255, Color.alpha(pixel))
+                val visible = Color.alpha(pixel) > 127 && (it === icon.monochrome || !halo)
                 if (visible) {
                     ink++
                     assertTrue("Outside 66dp safe circle at $x,$y", hypot(x+.5-216,y+.5-216) <= 132)

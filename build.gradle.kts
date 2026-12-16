@@ -10,7 +10,7 @@ android {
         applicationId = "com.antoniovfranco.kipilu"
         minSdk = 30
         targetSdk = 37
-        versionCode = 6
+        versionCode = 7
         versionName = "1.0"
     }
     // All languages are available offline, regardless of device locale.
