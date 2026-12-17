@@ -34,4 +34,12 @@
     <string name="language">Язык</string>
     <string name="open_fullscreen">Открыть редактор на весь экран</string>
     <string name="return_bubble">Вернуться к плавающему значку</string>
+    <string name="book_default">Заметки %1$d</string>
+    <string name="book_actions">Параметры %1$s</string>
+    <string name="rename">Переименовать</string>
+    <string name="add_note">Добавить заметку</string>
+    <string name="book_name">Название (необязательно)</string>
+    <string name="save_name">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="restore_book">Отменить очистку в %1$s</string>
 </resources>

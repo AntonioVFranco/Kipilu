@@ -34,4 +34,12 @@
     <string name="language">语言</string>
     <string name="open_fullscreen">全屏打开编辑器</string>
     <string name="return_bubble">返回悬浮气泡</string>
+    <string name="book_default">笔记 %1$d</string>
+    <string name="book_actions">%1$s 的选项</string>
+    <string name="rename">重命名</string>
+    <string name="add_note">添加笔记</string>
+    <string name="book_name">名称（可选）</string>
+    <string name="save_name">保存</string>
+    <string name="cancel">取消</string>
+    <string name="restore_book">撤销清空 %1$s</string>
 </resources>

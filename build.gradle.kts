@@ -10,8 +10,8 @@ android {
         applicationId = "com.antoniovfranco.kipilu"
         minSdk = 30
         targetSdk = 37
-        versionCode = 7
-        versionName = "1.0"
+        versionCode = 9
+        versionName = "1.2"
     }
     // All languages are available offline, regardless of device locale.
     bundle.language.enableSplit = false

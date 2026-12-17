@@ -10,24 +10,25 @@
 
 <p dir="rtl"><small>يتطلب Android 11 أو إصدارًا أحدث.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-ar.png" alt="تنزيل Kipilu 1.0" height="36"></a></p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.2"><img src="../assets/download-ar.png" alt="تنزيل Kipilu 1.2" height="36"></a></p>
 
 <h2 dir="rtl">طريقة الاستخدام</h2>
 
 <ol dir="rtl">
-<li>نزّل ملف APK من قسم GitHub Releases، وافتحه على جهاز أندرويد واتّبع تعليمات التثبيت.</li>
+<li>نزّل ملف APK من قسم GitHub Releases، وافتحه على جهاز أندرويد واتّبع تعليمات التثبيت. إذا كنت تستخدم الإصدار ١٫٠، فثبّت الإصدار ١٫٢ من دون إزالة Kipilu. ستجد قائمتك السابقة تلقائيًا في دفتر <strong>الملاحظات ١</strong>.</li>
 <li>افتح Kipilu وامنحه إذن الظهور فوق التطبيقات الأخرى لاستخدام الفقاعة العائمة.</li>
+<li>اضغط على اسم الدفتر للتنقل بين الدفاتر. اختر <strong>إضافة ملاحظة</strong> لإنشاء دفتر جديد. لتغيير اسمه، افتح قائمة النقاط الثلاث بجانب الاسم واختر <strong>إعادة التسمية</strong>.</li>
 <li>بعد نسخ كلمة أو عبارة في Chrome أو في تطبيق آخر، عد إلى القراءة بثلاث لمسات: اضغط على الفقاعة لفتح Kipilu، ثم على <strong>لصق</strong>، ثم أغلق اللوحة. يُضاف كل مدخل في سطر مستقل.</li>
 <li>اضغط على أيقونة التوسيع لاستخدام وضع ملء الشاشة، وعلى أيقونة التصغير للعودة إلى الوضع العائم.</li>
-<li>اضغط على «نسخ الكل» (Copy all) لمشاركة القائمة حيث تريد. تُفرغ أيقونة سلة المهملات القائمة، ويمكنك استعادتها عبر «تراجع» (Undo) في الجلسة الحالية.</li>
+<li>يعمل الخياران <strong>لصق</strong> و<strong>نسخ الكل</strong> في الدفتر المحدد فقط. تمسح سلة المهملات النص وتُبقي الدفتر. خلال الجلسة نفسها، يعيد خيار <strong>تراجع</strong> النص إلى دفتره الأصلي حتى لو انتقلت إلى دفتر آخر.</li>
 </ol>
 
 <h2 dir="rtl">لقطات الشاشة</h2>
 
-<p align="center"><img src="../assets/screenshots/ar-floating.png" alt="المفكرة العائمة" width="320"> <img src="../assets/screenshots/ar-fullscreen.png" alt="المحرر بملء الشاشة" width="260"></p>
+<p align="center"><img src="../assets/screenshots/ar-floating.png" alt="اللوحة العائمة مع قائمة مفردات" width="320"> <img src="../assets/screenshots/ar-fullscreen.png" alt="قائمة الدفاتر مع علامة اختيار بجانب الدفتر النشط" width="320"></p>
 
 <p align="center" dir="rtl"><em>لقطات من اختبارات Android تتضمن ملاحظات تجريبية.</em></p>
 
 <h2 dir="rtl">الخصوصية</h2>
 
-<p dir="rtl">إذا أغلقت Kipilu بالخطأ، فستجد الكلمات والعبارات المحفوظة على جهازك عند فتحه مجددًا. تبقى القائمة حتى تمسحها بنفسك. يقرأ Kipilu الحافظة عند الضغط على «لصق».</p>
+<p dir="rtl">يحفظ Kipilu كل دفتر على جهازك ويفتح في المرة التالية آخر دفتر استخدمته. يقرأ Kipilu الحافظة عند الضغط على «لصق».</p>

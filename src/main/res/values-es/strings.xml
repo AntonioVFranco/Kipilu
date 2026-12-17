@@ -34,4 +34,12 @@
     <string name="language">Idioma</string>
     <string name="open_fullscreen">Abrir el editor a pantalla completa</string>
     <string name="return_bubble">Volver a la burbuja flotante</string>
+    <string name="book_default">Notas %1$d</string>
+    <string name="book_actions">Opciones de %1$s</string>
+    <string name="rename">Cambiar nombre</string>
+    <string name="add_note">Añadir nota</string>
+    <string name="book_name">Nombre (opcional)</string>
+    <string name="save_name">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="restore_book">Deshacer el borrado en %1$s</string>
 </resources>

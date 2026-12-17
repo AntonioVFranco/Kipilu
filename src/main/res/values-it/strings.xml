@@ -34,4 +34,12 @@
     <string name="language">Lingua</string>
     <string name="open_fullscreen">Apri l’editor a schermo intero</string>
     <string name="return_bubble">Torna alla bolla mobile</string>
+    <string name="book_default">Note %1$d</string>
+    <string name="book_actions">Opzioni per %1$s</string>
+    <string name="rename">Rinomina</string>
+    <string name="add_note">Aggiungi nota</string>
+    <string name="book_name">Nome (facoltativo)</string>
+    <string name="save_name">Salva</string>
+    <string name="cancel">Annulla</string>
+    <string name="restore_book">Annulla cancellazione in %1$s</string>
 </resources>

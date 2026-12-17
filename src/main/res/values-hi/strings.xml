@@ -34,4 +34,12 @@
     <string name="language">भाषा</string>
     <string name="open_fullscreen">संपादक को पूरी स्क्रीन पर खोलें</string>
     <string name="return_bubble">फ़्लोटिंग बबल पर वापस जाएँ</string>
+    <string name="book_default">नोट्स %1$d</string>
+    <string name="book_actions">%1$s के विकल्प</string>
+    <string name="rename">नाम बदलें</string>
+    <string name="add_note">नोट जोड़ें</string>
+    <string name="book_name">नाम (वैकल्पिक)</string>
+    <string name="save_name">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="restore_book">%1$s में मिटाया गया टेक्स्ट वापस लाएँ</string>
 </resources>

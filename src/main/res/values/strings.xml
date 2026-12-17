@@ -35,4 +35,12 @@
     <string name="language">Language</string>
     <string name="open_fullscreen">Open full-screen editor</string>
     <string name="return_bubble">Return to floating bubble</string>
+    <string name="book_default">Notes %1$d</string>
+    <string name="book_actions">Options for %1$s</string>
+    <string name="rename">Rename</string>
+    <string name="add_note">Add note</string>
+    <string name="book_name">Name (optional)</string>
+    <string name="save_name">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="restore_book">Undo clear in %1$s</string>
 </resources>

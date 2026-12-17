@@ -123,7 +123,9 @@ class MainActivity : ComponentActivity() {
                         }
                         if (settings) Options(app)
                         else {
-                            Box(Modifier.weight(1f).padding(vertical = 8.dp)) { Editor(app) }
+                            val picker = remember(app.visit) { Picker() }
+                            BookBar(app, picker)
+                            Box(Modifier.weight(1f).padding(vertical = 8.dp)) { BookBody(app, picker) }
                             if (!typing) {
                                 if (app.problemId != 0) Text(stringResource(app.problemId), style = MaterialTheme.typography.bodySmall)
                                 Row(Modifier.fillMaxWidth().toggleable(app.running, role = Role.Switch) {
@@ -180,7 +182,7 @@ internal fun Brand(compact: Boolean = false) {
     Icon(painterResource(R.drawable.kipilu_cloud), null, Modifier.size(if (compact) 26.dp else 32.dp),
         tint = MaterialTheme.colorScheme.primary)
     BoxWithConstraints(Modifier.padding(start = 8.dp)) {
-        val title = stringResource(if (compact) R.string.notes else R.string.app_name)
+        val title = stringResource(R.string.app_name)
         val typography = MaterialTheme.typography
         val style = (if (compact) typography.titleMedium else typography.titleLarge)
             .copy(fontWeight = FontWeight.SemiBold)
@@ -197,25 +199,51 @@ internal fun NotesPanel(
 ) {
     Surface(Modifier.fillMaxSize(), shape = MaterialTheme.shapes.extraLarge,
         color = MaterialTheme.colorScheme.surfaceContainerLow) {
-        Column(Modifier.padding(horizontal = 16.dp).padding(top = 6.dp, bottom = 16.dp)) {
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) { Brand(true) }
-                Tool(R.drawable.fullscreen, R.string.open_fullscreen, openEditor)
-                HistoryTools(app)
-                Tool(R.drawable.stop, R.string.stop, stop)
-                Tool(R.drawable.collapse, R.string.collapse, collapse)
+        BoxWithConstraints(Modifier.padding(top = 6.dp, bottom = 12.dp)) {
+            val picker = remember(app.visit) { Picker() }
+            val labelWidth = rememberTextMeasurer().measure(
+                app.current.title(), MaterialTheme.typography.titleSmall, maxLines = 1
+            ).size.width
+            // Reserve the four tools, mascot, chevron and padding before placing a title inline.
+            val inline = !app.canUndo && maxWidth >= 320.dp &&
+                (maxHeight < 240.dp || with(LocalDensity.current) { labelWidth.toDp() <= maxWidth - 268.dp })
+            Column {
+                Row(Modifier.fillMaxWidth().padding(start = 12.dp, end = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically) {
+                    Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
+                        if (inline) {
+                            Icon(painterResource(R.drawable.kipilu_cloud), null, Modifier.size(26.dp),
+                                tint = MaterialTheme.colorScheme.primary)
+                            Spacer(Modifier.width(4.dp))
+                            BookButton(app, picker, Modifier.weight(1f))
+                        } else Brand(true)
+                    }
+                    Tool(R.drawable.fullscreen, R.string.open_fullscreen, openEditor)
+                    HistoryTools(app)
+                    Tool(R.drawable.stop, R.string.stop, stop)
+                    Tool(R.drawable.collapse, R.string.collapse, collapse)
+                }
+                if (!inline) Box(Modifier.padding(horizontal = 16.dp)) { BookBar(app, picker) }
+                Spacer(Modifier.height(if (inline) 8.dp else 4.dp))
+                Box(Modifier.weight(1f).padding(horizontal = 16.dp)) { BookBody(app, picker, fallback) }
             }
-            Spacer(Modifier.height(6.dp))
-            Editor(app, fallback)
         }
     }
 }
 
 @Composable
 private fun HistoryTools(app: NotesApp) {
-    // Insert before the trash so its hit target stays fixed on a second tap.
-    if (app.canUndo) Tool(R.drawable.undo, R.string.undo, app::undo)
-    Tool(R.drawable.trash, R.string.delete_all, app::deleteAll)
+    val visit = app.visit
+    if (app.undoBook?.id == app.active) {
+        Tool(R.drawable.undo, R.string.undo) {
+            if (app.visit == visit && app.undoBook?.id == app.active) app.undo()
+        }
+    }
+    val target = app.current.title()
+    IconButton({ if (app.visit == visit) app.deleteAll() },
+        Modifier.size(48.dp).semantics { stateDescription = target }) {
+        Icon(painterResource(R.drawable.trash), stringResource(R.string.delete_all))
+    }
 }
 
 @Composable
@@ -299,23 +327,40 @@ private fun ActionLabel(icon: Int, label: Int, showIcon: Boolean) {
     Text(stringResource(label))
 }
 
+// Each input connection owns its composition and tracks the last text it saw.
+// A different window's edit, a switch (even A -> B -> A), or disposal expires it.
+internal class EditorInput(private val app: NotesApp) {
+    private var revision = app.revision
+    var field by mutableStateOf(TextFieldValue(app.note.text, app.selection))
+        private set
+    val current get() = revision == app.revision
+    fun close() { revision = -1 }
+    fun accept(value: TextFieldValue) {
+        if (!current) return
+        app.update(app.note.copy(text = value.text))
+        app.selection = value.selection
+        revision = app.revision
+        field = value
+    }
+}
+
 @Composable
 fun Editor(app: NotesApp, fallback: (() -> Unit)? = null) {
+    key(app.visit) { ActiveEditor(app, fallback) }
+}
+
+@Composable
+private fun ActiveEditor(app: NotesApp, fallback: (() -> Unit)?) {
     val view = LocalView.current
     val clipboard = remember { view.context.getSystemService(ClipboardManager::class.java)!! }
-    var field by remember { mutableStateOf(TextFieldValue(app.note.text, app.selection)) }
-    var message by remember { mutableIntStateOf(0) }
-    var blocked by remember { mutableStateOf(false) }
-    LaunchedEffect(app.note.text, app.selection) {
-        if (field.text != app.note.text) {
-            field = TextFieldValue(app.note.text, app.selection)
-            message = 0
-            blocked = false
-        } else if (field.selection != app.selection) {
-            field = field.copy(selection = app.selection)
-        }
-    }
+    var binding by remember { mutableStateOf(EditorInput(app)) }
+    if (!binding.current) binding = EditorInput(app)
+    val input = binding
+    DisposableEffect(input) { onDispose { input.close() } }
+    var message by remember(input) { mutableIntStateOf(0) }
+    var blocked by remember(input) { mutableStateOf(false) }
     fun paste() {
+        if (!input.current) return
         val clip = try {
             if (view.hasWindowFocus()) clipboard.primaryClip else null
         } catch (_: RuntimeException) { null }
@@ -326,9 +371,7 @@ fun Editor(app: NotesApp, fallback: (() -> Unit)? = null) {
             blocked -> R.string.blocked
             next == null -> R.string.empty
             else -> {
-                app.update(next)
-                app.selection = TextRange(next.cursorAfterPaste)
-                field = TextFieldValue(next.text, app.selection)
+                input.accept(TextFieldValue(next.text, TextRange(next.cursorAfterPaste)))
                 0
             }
         }
@@ -354,10 +397,8 @@ fun Editor(app: NotesApp, fallback: (() -> Unit)? = null) {
         // Very short IME windows and large fonts can scroll without shrinking action targets.
         Column(Modifier.verticalScroll(rememberScrollState()).height(maxOf(maxHeight, minHeight + extra)),
             verticalArrangement = Arrangement.spacedBy(gap)) {
-            TextField(field, {
-                field = it
-                app.update(app.note.copy(text = it.text))
-                app.selection = it.selection
+            TextField(input.field, {
+                input.accept(it)
                 message = 0
                 blocked = false
             }, Modifier.fillMaxWidth().weight(1f).semantics { contentDescription = notesLabel },
@@ -380,6 +421,7 @@ fun Editor(app: NotesApp, fallback: (() -> Unit)? = null) {
                     ActionLabel(R.drawable.paste, R.string.paste, icons)
                 }
                 FilledTonalButton({
+                    if (!input.current) return@FilledTonalButton
                     blocked = false
                     message = try {
                         clipboard.setPrimaryClip(ClipData.newPlainText(app.getString(R.string.app_name), app.note.copyAll()))

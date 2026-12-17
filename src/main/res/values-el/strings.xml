@@ -34,4 +34,12 @@
     <string name="language">Γλώσσα</string>
     <string name="open_fullscreen">Άνοιγμα επεξεργαστή σε πλήρη οθόνη</string>
     <string name="return_bubble">Επιστροφή στην αιωρούμενη φυσαλίδα</string>
+    <string name="book_default">Σημειώσεις %1$d</string>
+    <string name="book_actions">Επιλογές για %1$s</string>
+    <string name="rename">Μετονομασία</string>
+    <string name="add_note">Προσθήκη σημείωσης</string>
+    <string name="book_name">Όνομα (προαιρετικό)</string>
+    <string name="save_name">Αποθήκευση</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="restore_book">Αναίρεση διαγραφής στο %1$s</string>
 </resources>

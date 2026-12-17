@@ -1,6 +1,6 @@
-# Building Kipilu 1.0
+# Building Kipilu 1.2
 
-Kipilu is a single Android application in the root Gradle project. The application ID is `com.antoniovfranco.kipilu`, version code 6. The Kotlin namespace is `dev.engnotes` and the Gradle project name is `ENGNotes`. The app runs on Android 11 (API 30) or later.
+Kipilu is a single Android application in the root Gradle project. The application ID is `com.antoniovfranco.kipilu`, version code 9. The Kotlin namespace is `dev.engnotes` and the Gradle project name is `ENGNotes`. The app runs on Android 11 (API 30) or later.
 
 ## Prerequisites
 

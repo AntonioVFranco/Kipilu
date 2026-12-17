@@ -10,28 +10,29 @@
 
 <p dir="ltr"><small>Requires Android 11 or later.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="docs/assets/download-en.png" alt="Download Kipilu 1.0" height="36"></a></p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.2"><img src="docs/assets/download-en.png" alt="Download Kipilu 1.2" height="36"></a></p>
 
 <h2 dir="ltr">How to use Kipilu</h2>
 
 <ol dir="ltr">
-<li>Download the APK from GitHub Releases, open it on Android, and follow the installation prompts.</li>
+<li>Download the APK from GitHub Releases, open it on Android, and follow the installation prompts. Upgrading from 1.0? Install 1.2 without uninstalling Kipilu. Your existing list opens in <strong>Notes 1</strong>.</li>
 <li>Open Kipilu and allow it to display over other apps. That’s what lets the floating bubble appear over your reading app.</li>
+<li>Tap the notebook name to switch lists. Choose <strong>Add note</strong> to start a new one, or open the three-dot menu beside a name and choose <strong>Rename</strong>.</li>
 <li>Once you’ve copied a word or phrase in Chrome or another app, it takes three taps to get back to reading: tap the bubble to open Kipilu, tap <strong>Paste</strong>, then close the panel. Each entry goes on its own line.</li>
 <li>Tap the expand icon for the full-screen editor. Tap the reverse icon to return to the floating bubble.</li>
-<li>Tap <strong>Copy all</strong> to take the list to a chat or another app. The trash icon clears the list. If you tapped it by mistake, use <strong>Undo</strong> before closing the session.</li>
+<li><strong>Paste</strong> and <strong>Copy all</strong> work only in the selected notebook. The trash icon clears its text but keeps the notebook. During the same session, <strong>Undo</strong> restores the text to its original notebook, even after you switch.</li>
 </ol>
 
 <h2 dir="ltr">Screenshots</h2>
 
-<p align="center"><img src="docs/assets/screenshots/en-floating.png" alt="Floating notepad" width="320"> <img src="docs/assets/screenshots/en-fullscreen.png" alt="Full-screen editor" width="260"></p>
+<p align="center"><img src="docs/assets/screenshots/en-floating.png" alt="Floating panel with a vocabulary list" width="320"> <img src="docs/assets/screenshots/en-fullscreen.png" alt="Notebook selector with the active notebook checked" width="320"></p>
 
 <p align="center" dir="ltr"><em>Android test captures with sample notes.</em></p>
 
 <h2 dir="ltr">Your notes</h2>
 
-<p dir="ltr">If you close Kipilu by accident, the words and phrases you saved will still be on your device the next time you open it. The list stays until you clear it. Kipilu reads the clipboard when you tap Paste.</p>
+<p dir="ltr">Kipilu saves each notebook on your device and reopens the last one you used. Kipilu reads the clipboard when you tap Paste.</p>
 
 <h2 dir="ltr">Source code</h2>
 
-<p dir="ltr">Kipilu 1.0 is open source under the <a href="LICENSE">MIT License</a>. See <a href="BUILDING.md">Building Kipilu</a> to compile the app or run its tests, and <a href="THIRD-PARTY-NOTICES.md">Third-party notices</a> for component licenses.</p>
+<p dir="ltr">Kipilu 1.2 is open source under the <a href="LICENSE">MIT License</a>. See <a href="BUILDING.md">Building Kipilu</a> to compile the app or run its tests, and <a href="THIRD-PARTY-NOTICES.md">Third-party notices</a> for component licenses.</p>

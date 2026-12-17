@@ -10,24 +10,25 @@
 
 <p dir="ltr"><small>Erfordert Android 11 oder neuer.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-de.png" alt="Kipilu 1.0 herunterladen" height="36"></a></p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.2"><img src="../assets/download-de.png" alt="Kipilu 1.2 herunterladen" height="36"></a></p>
 
 <h2 dir="ltr">So benutzt du Kipilu</h2>
 
 <ol dir="ltr">
-<li>Lade die APK unter GitHub Releases herunter, öffne sie auf Android und folge den Installationshinweisen.</li>
+<li>Lade die APK unter GitHub Releases herunter, öffne sie auf Android und folge den Installationshinweisen. Wenn du Version 1.0 nutzt, installiere 1.2, ohne Kipilu zu deinstallieren. Deine bisherige Liste findest du automatisch unter <strong>Notizen 1</strong>.</li>
 <li>Öffne Kipilu und erlaube die Anzeige über anderen Apps. Dann erscheint die schwebende Blase auch beim Lesen.</li>
+<li>Tippe auf den Namen des Notizbuchs, um die Liste zu wechseln. Mit <strong>Notiz hinzufügen</strong> legst du ein Notizbuch an. Öffne das Dreipunktmenü neben dem Namen und wähle <strong>Umbenennen</strong>, um den Namen zu ändern.</li>
 <li>Nachdem du in Chrome oder einer anderen App ein Wort oder einen Satz kopiert hast, reichen drei Berührungen, um weiterzulesen: Tippe auf die Blase, um Kipilu zu öffnen, dann auf <strong>Einfügen</strong> und schließlich auf das Symbol zum Schließen. Jeder Eintrag steht in einer eigenen Zeile.</li>
 <li>Das Symbol zum Vergrößern öffnet den Editor im Vollbild. Mit dem umgekehrten Symbol kehrst du zur schwebenden Blase zurück.</li>
-<li>Mit <strong>Alles kopieren</strong> übernimmst du die Liste in einen Chat oder eine andere App. Der Papierkorb leert die Liste. War das ein Versehen, tippe auf <strong>Rückgängig</strong>, bevor du die Sitzung beendest.</li>
+<li><strong>Einfügen</strong> und <strong>Alles kopieren</strong> gelten nur für das ausgewählte Notizbuch. Der Papierkorb löscht den Text und behält das Notizbuch bei. Mit <strong>Rückgängig</strong> stellst du den Text in derselben Sitzung im ursprünglichen Notizbuch wieder her, auch nach einem Wechsel.</li>
 </ol>
 
 <h2 dir="ltr">Screenshots</h2>
 
-<p align="center"><img src="../assets/screenshots/de-floating.png" alt="Schwebender Notizblock" width="320"> <img src="../assets/screenshots/de-fullscreen.png" alt="Vollbild-Editor" width="260"></p>
+<p align="center"><img src="../assets/screenshots/de-floating.png" alt="Schwebendes Fenster mit einer Vokabelliste" width="320"> <img src="../assets/screenshots/de-fullscreen.png" alt="Auswahl der Notizbücher mit Häkchen am aktiven Notizbuch" width="320"></p>
 
 <p align="center" dir="ltr"><em>Android-Testaufnahmen mit Beispielnotizen.</em></p>
 
 <h2 dir="ltr">Deine Notizen</h2>
 
-<p dir="ltr">Wenn du Kipilu aus Versehen schließt, findest du die gespeicherten Wörter und Sätze beim nächsten Öffnen auf deinem Gerät wieder. Die Liste bleibt erhalten, bis du sie löschst. Kipilu liest die Zwischenablage, wenn du auf Einfügen tippst.</p>
+<p dir="ltr">Kipilu speichert jedes Notizbuch auf deinem Gerät und öffnet beim nächsten Start das zuletzt verwendete. Kipilu liest die Zwischenablage, wenn du auf Einfügen tippst.</p>

@@ -10,24 +10,25 @@
 
 <p dir="ltr"><small>Requer Android 11 ou mais recente.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-pt.png" alt="Baixar Kipilu 1.0" height="36"></a></p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.2"><img src="../assets/download-pt.png" alt="Baixar Kipilu 1.2" height="36"></a></p>
 
 <h2 dir="ltr">Como usar o Kipilu</h2>
 
 <ol dir="ltr">
-<li>Baixe o APK na seção Releases do GitHub, abra o arquivo no Android e siga as instruções de instalação.</li>
+<li>Baixe o APK na seção Releases do GitHub, abra o arquivo no Android e siga as instruções de instalação. Se você usa a versão 1.0, instale a 1.2 sem desinstalar o Kipilu. Sua lista passa automaticamente para <strong>Notas 1</strong>.</li>
 <li>Abra o Kipilu e permita que ele seja exibido sobre outros apps. É essa permissão que faz a bolha aparecer por cima do app de leitura.</li>
+<li>Toque no nome do caderno para trocar de lista. Para criar um caderno, toque em <strong>Adicionar nota</strong>. Para mudar o nome, abra o menu de três pontos ao lado dele e escolha <strong>Renomear</strong>.</li>
 <li>Depois de copiar uma palavra ou frase no Chrome ou em outro app, são três toques para retomar a leitura: toque na bolha para abrir o Kipilu, toque em <strong>Colar</strong> e feche o painel. Cada item fica em uma linha.</li>
 <li>Toque no ícone de expandir para abrir o editor em tela cheia. Use o ícone inverso para voltar à bolha flutuante.</li>
-<li>Toque em <strong>Copiar tudo</strong> para levar a lista a uma conversa ou a outro app. A lixeira apaga a lista. Se tocar nela por engano, use <strong>Desfazer</strong> antes de encerrar a sessão.</li>
+<li><strong>Colar</strong> e <strong>Copiar tudo</strong> valem apenas para o caderno selecionado. A lixeira apaga o texto, mas mantém o caderno. Na mesma sessão, <strong>Desfazer</strong> recupera o texto no caderno de origem, mesmo que você já tenha trocado de caderno.</li>
 </ol>
 
 <h2 dir="ltr">Capturas de tela</h2>
 
-<p align="center"><img src="../assets/screenshots/pt-floating.png" alt="Bloco de notas flutuante" width="320"> <img src="../assets/screenshots/pt-fullscreen.png" alt="Editor em tela cheia" width="260"></p>
+<p align="center"><img src="../assets/screenshots/pt-floating.png" alt="Painel flutuante com uma lista de vocabulário" width="320"> <img src="../assets/screenshots/pt-fullscreen.png" alt="Seletor de cadernos com o caderno ativo marcado" width="320"></p>
 
 <p align="center" dir="ltr"><em>Capturas de teste no Android, com anotações de exemplo.</em></p>
 
 <h2 dir="ltr">Suas anotações</h2>
 
-<p dir="ltr">Se você fechar o Kipilu sem querer, as palavras e frases salvas ainda estarão no aparelho quando você voltar. A lista fica guardada até você apagá-la. O Kipilu lê a área de transferência quando você toca em Colar.</p>
+<p dir="ltr">O Kipilu salva cada caderno no aparelho e volta a abrir o último que você usou. O Kipilu lê a área de transferência quando você toca em Colar.</p>

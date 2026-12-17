@@ -1,605 +1,607 @@
 {
-  "source": "Kipilu 0.3.1 UI • Compose / Robolectric 4.18.1, Android API 35 native graphics • synthetic notes",
+  "source": "Kipilu 1.2 (9), Compose / Robolectric 4.18.1, Android API 35 native graphics. Synthetic vocabulary only.",
+  "display": "360 × 640 dp at 480 dpi, 1080 × 1920 px, RGBA. No resampling.",
   "modes": {
-    "floating": "Expanded Bubble service window, dark jade, 352 × 316 dp, 960 dpi. Native Material corners.",
-    "fullscreen": "MainActivity, light indigo, 360 × 720 dp, 640 dpi. Documentation mask with 28 dp corner radius."
+    "floating": "Expanded Bubble service at its Android window coordinates, dark jade. The area outside the 340 × 316 dp window is transparent.",
+    "fullscreen": "MainActivity with the notebook selector open, light indigo. Documentation corner radius of 28 dp."
   },
   "checks": [
-    "Selected Android resource locale",
-    "Rendered UI labels and accessibility actions match localized resources",
-    "Exact synthetic note in editable field",
-    "Layout direction and action order",
-    "Distinct decoded RGBA images and note regions",
-    "Verified corner transparency and opaque interior",
-    "Visual review of all 16 locales"
+    "Resource locale, direction and localized controls",
+    "Selected notebook, untruncated title and synthetic note text",
+    "Unique decoded pixels, native size and transparent corners"
   ],
   "locales": {
     "en": {
       "tag": "en",
       "direction": "ltr",
       "labels": {
-        "notes": "Notes",
+        "book_default": "Notes 1",
+        "add_note": "Add note",
+        "rename": "Rename",
         "paste": "Paste",
-        "copyAll": "Copy all",
-        "floatingBubble": "Floating bubble"
+        "copy_all": "Copy all",
+        "undo": "Undo"
       },
+      "sampleNotebooks": [
+        "Morning walks",
+        "At the café",
+        "Travel"
+      ],
       "syntheticNotes": [
         "morning light",
         "quiet street",
         "after the rain",
-        "fresh air",
-        "on the way home"
+        "fresh air"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "en-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 130640,
-        "sha256": "774c5e6288ceabc47f255768ea34d5931b2cf0d31e25ce54cbc645eb82325cbc"
-      },
-      "fullscreen": {
-        "file": "en-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 106280,
-        "sha256": "ef651bfd2fbeb2e64caa9c5b3349e315f0ec43e0fcc97bd67aab158bb8f1fe8c"
-      }
-    },
-    "hi": {
-      "tag": "hi",
-      "direction": "ltr",
-      "labels": {
-        "notes": "नोट्स",
-        "paste": "पेस्ट करें",
-        "copyAll": "सब कॉपी करें",
-        "floatingBubble": "फ़्लोटिंग बबल"
-      },
-      "syntheticNotes": [
-        "सुबह की रोशनी",
-        "शांत गली",
-        "बारिश के बाद",
-        "ताज़ी हवा",
-        "घर लौटते समय"
-      ],
-      "checksPassed": true,
-      "floating": {
-        "file": "hi-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 139988,
-        "sha256": "ca71fb29e6782254d6b4d0f873779f1836c9d921b23d00d7e193df40c1d10c7f"
-      },
-      "fullscreen": {
-        "file": "hi-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 111664,
-        "sha256": "426237face0e990aca0a93253805bb519632dae04bef36c60faf525c54bb5f40"
+      "captures": {
+        "floating": {
+          "file": "en-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "26679b5261fd7fd30e9dc21e94f2a2dbc3c7059ca4984af879a204603924d88f"
+        },
+        "fullscreen": {
+          "file": "en-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "97cd2b5ed9434bc6643b4ca064c0390dc14e5ea6d1b2e6d6046b0b17ddc7ee9a"
+        }
       }
     },
     "pt": {
       "tag": "pt-BR",
       "direction": "ltr",
       "labels": {
-        "notes": "Notas",
+        "book_default": "Notas 1",
+        "add_note": "Adicionar nota",
+        "rename": "Renomear",
         "paste": "Colar",
-        "copyAll": "Copiar tudo",
-        "floatingBubble": "Bolha flutuante"
+        "copy_all": "Copiar tudo",
+        "undo": "Desfazer"
       },
+      "sampleNotebooks": [
+        "Caminhadas matinais",
+        "No café",
+        "Viagens"
+      ],
       "syntheticNotes": [
         "luz da manhã",
         "rua tranquila",
         "depois da chuva",
-        "ar fresco",
-        "a caminho de casa"
+        "ar fresco"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "pt-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 142763,
-        "sha256": "494b5f7a43cbc12826b1bbe3322a07c4d19423b92b22f4ea17f9d30b95fddc49"
-      },
-      "fullscreen": {
-        "file": "pt-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 112480,
-        "sha256": "4a92a69f993fdc203759d2f7bd9e2299c371d121967b98bc30af17ecf1a8ada8"
+      "captures": {
+        "floating": {
+          "file": "pt-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "b7635d34e0e34cafa83219d18cc0fa387fa6ee71b94e1d160aa05444ede9057c"
+        },
+        "fullscreen": {
+          "file": "pt-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "b6a1d3ce22844eae9813dda6a9df99fee3f72913a437fb27864cb89df71b510f"
+        }
       }
     },
     "es": {
       "tag": "es",
       "direction": "ltr",
       "labels": {
-        "notes": "Notas",
+        "book_default": "Notas 1",
+        "add_note": "Añadir nota",
+        "rename": "Cambiar nombre",
         "paste": "Pegar",
-        "copyAll": "Copiar todo",
-        "floatingBubble": "Burbuja flotante"
+        "copy_all": "Copiar todo",
+        "undo": "Deshacer"
       },
+      "sampleNotebooks": [
+        "Paseos matutinos",
+        "En la cafetería",
+        "Viajes"
+      ],
       "syntheticNotes": [
         "luz de la mañana",
         "calle tranquila",
         "después de la lluvia",
-        "aire fresco",
-        "de camino a casa"
+        "aire fresco"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "es-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 145283,
-        "sha256": "e43c4057eacd5755a72569e41eedcff102c8cf1d015529452bb5c94b792d413f"
-      },
-      "fullscreen": {
-        "file": "es-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 115456,
-        "sha256": "bf397d09340d2a9cbf0baf8d10bb075a854037acc4d2869d849925c25ff26c3d"
+      "captures": {
+        "floating": {
+          "file": "es-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "9b0004e019f6dcc018d9c0c5bd4402635d7a67516debbdaec5c756eeb4e9f600"
+        },
+        "fullscreen": {
+          "file": "es-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "09afe727b02c005bd8f854e08312090568cd8f508de48f1798d1e505b2c00aea"
+        }
       }
     },
     "it": {
       "tag": "it",
       "direction": "ltr",
       "labels": {
-        "notes": "Note",
+        "book_default": "Note 1",
+        "add_note": "Aggiungi nota",
+        "rename": "Rinomina",
         "paste": "Incolla",
-        "copyAll": "Copia tutto",
-        "floatingBubble": "Bolla mobile"
+        "copy_all": "Copia tutto",
+        "undo": "Annulla"
       },
+      "sampleNotebooks": [
+        "Passeggiate mattutine",
+        "Al bar",
+        "Viaggi"
+      ],
       "syntheticNotes": [
         "luce del mattino",
         "strada tranquilla",
         "dopo la pioggia",
-        "aria fresca",
-        "tornando a casa"
+        "aria fresca"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "it-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 137592,
-        "sha256": "be4d4f15f3a5d2dd688b081aba9124adccb043704f9522572d54add4f7e4d3a6"
-      },
-      "fullscreen": {
-        "file": "it-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 110992,
-        "sha256": "eaabf8389af3a96ca9c3afc721dbb9d3b22fd75c5155f76403c2ae634fb2e8bb"
+      "captures": {
+        "floating": {
+          "file": "it-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "88df0ac374455ee0c281e83f583a0aee482eed848b1225dfc14c3f1587ae7212"
+        },
+        "fullscreen": {
+          "file": "it-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "c171181f9ef1becb0cf288c35d6a31211549652d93fb4fd92b92f2f452c79246"
+        }
       }
     },
     "fr": {
       "tag": "fr",
       "direction": "ltr",
       "labels": {
-        "notes": "Notes",
+        "book_default": "Notes 1",
+        "add_note": "Ajouter une note",
+        "rename": "Renommer",
         "paste": "Coller",
-        "copyAll": "Tout copier",
-        "floatingBubble": "Bulle flottante"
+        "copy_all": "Tout copier",
+        "undo": "Annuler"
       },
+      "sampleNotebooks": [
+        "Balades du matin",
+        "Au café",
+        "Voyages"
+      ],
       "syntheticNotes": [
         "lumière du matin",
         "rue calme",
         "après la pluie",
-        "air frais",
-        "sur le chemin du retour"
+        "air frais"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "fr-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 132263,
-        "sha256": "2f6e02a9ab9d9413bf311c701862c7d48869ce0e5eca06cdc9bc386545ef5e2e"
-      },
-      "fullscreen": {
-        "file": "fr-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 106553,
-        "sha256": "8ea235bf36a18679b28cb1ab97284813ff411122bd95914447bc3289d714a71f"
+      "captures": {
+        "floating": {
+          "file": "fr-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "128539415935ddf9a07caa77c420cbaec9b780465af7827b36bb5e40b46cad5b"
+        },
+        "fullscreen": {
+          "file": "fr-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "5416b6d389701c2744f5c2c1e65138927cd27ea7a4d49625d686323d5c2cbc1e"
+        }
       }
     },
     "de": {
       "tag": "de",
       "direction": "ltr",
       "labels": {
-        "notes": "Notizen",
+        "book_default": "Notizen 1",
+        "add_note": "Notiz hinzufügen",
+        "rename": "Umbenennen",
         "paste": "Einfügen",
-        "copyAll": "Alles kopieren",
-        "floatingBubble": "Schwebende Blase"
+        "copy_all": "Alles kopieren",
+        "undo": "Rückgängig"
       },
+      "sampleNotebooks": [
+        "Morgenspaziergänge",
+        "Im Café",
+        "Reisen"
+      ],
       "syntheticNotes": [
         "Morgenlicht",
         "ruhige Straße",
         "nach dem Regen",
-        "frische Luft",
-        "auf dem Heimweg"
+        "frische Luft"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "de-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 150410,
-        "sha256": "f1b5f96ed4f7d0238a11fa7b3c9c394f715e892556b5a4eb4e70c02c22752160"
-      },
-      "fullscreen": {
-        "file": "de-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 123482,
-        "sha256": "829b801cb82085d7756f09a92662d7da731efe8368e6a00590ad8b8b8de94f3f"
+      "captures": {
+        "floating": {
+          "file": "de-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "73b1270160c4b85b325b7227abad676fbe9983f6ca0b3427dcab2bb9d8196a47"
+        },
+        "fullscreen": {
+          "file": "de-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "fbea408fc1f2e4a1b9ffbef6733ec21cded2d67f11db8f4896bd6296b87ece6d"
+        }
       }
     },
     "el": {
       "tag": "el",
       "direction": "ltr",
       "labels": {
-        "notes": "Σημειώσεις",
+        "book_default": "Σημειώσεις 1",
+        "add_note": "Προσθήκη σημείωσης",
+        "rename": "Μετονομασία",
         "paste": "Επικόλληση",
-        "copyAll": "Αντιγραφή όλων",
-        "floatingBubble": "Αιωρούμενη φυσαλίδα"
+        "copy_all": "Αντιγραφή όλων",
+        "undo": "Αναίρεση"
       },
+      "sampleNotebooks": [
+        "Πρωινοί περίπατοι",
+        "Στο καφέ",
+        "Ταξίδια"
+      ],
       "syntheticNotes": [
         "πρωινό φως",
         "ήσυχος δρόμος",
         "μετά τη βροχή",
-        "καθαρός αέρας",
-        "στον δρόμο για το σπίτι"
+        "καθαρός αέρας"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "el-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 174917,
-        "sha256": "67dfca1209d70f010165501131d1157076328e79fa1c55ad9ffeaa2154619dd9"
-      },
-      "fullscreen": {
-        "file": "el-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 139388,
-        "sha256": "f305f7ae017e5ae7b0322d02a3a14b4d85d8108f84e73b750346af08b4057ef8"
+      "captures": {
+        "floating": {
+          "file": "el-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "ecd9198e31fb402aa8b1cb308c21152a91089d964fc22fcb992eec939e759b63"
+        },
+        "fullscreen": {
+          "file": "el-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "6fd4191cbf244f4b1de2d26ef4357ae6ee249cf85eb7954a47b60b2d77dd2268"
+        }
       }
     },
     "tr": {
       "tag": "tr",
       "direction": "ltr",
       "labels": {
-        "notes": "Notlar",
+        "book_default": "Notlar 1",
+        "add_note": "Not ekle",
+        "rename": "Yeniden adlandır",
         "paste": "Yapıştır",
-        "copyAll": "Tümünü kopyala",
-        "floatingBubble": "Yüzen baloncuk"
+        "copy_all": "Tümünü kopyala",
+        "undo": "Geri al"
       },
+      "sampleNotebooks": [
+        "Sabah yürüyüşleri",
+        "Kafede",
+        "Seyahat"
+      ],
       "syntheticNotes": [
         "sabah ışığı",
         "sessiz sokak",
         "yağmurdan sonra",
-        "temiz hava",
-        "eve dönerken"
+        "temiz hava"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "tr-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 144184,
-        "sha256": "6c7010e428ce7ed0c818b5af4dc4b8fd71784cc68ab1d2ad6ec1b8b3de62f668"
+      "captures": {
+        "floating": {
+          "file": "tr-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "48a293d2381fe1236895d39d79d48850db65f8489a1147054d977786968330a7"
+        },
+        "fullscreen": {
+          "file": "tr-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "204933bca944d7f1b6766a587f83e5c91c636c2b423092852734cbb4c6a8a1a1"
+        }
+      }
+    },
+    "hi": {
+      "tag": "hi",
+      "direction": "ltr",
+      "labels": {
+        "book_default": "नोट्स 1",
+        "add_note": "नोट जोड़ें",
+        "rename": "नाम बदलें",
+        "paste": "पेस्ट करें",
+        "copy_all": "सब कॉपी करें",
+        "undo": "पहले जैसा करें"
       },
-      "fullscreen": {
-        "file": "tr-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 117077,
-        "sha256": "b3da5c58cb2a7a2b7188a875a94e52a40f03748665d4ad954ef28114d12583a8"
+      "sampleNotebooks": [
+        "सुबह की सैर के शब्द",
+        "कैफ़े में",
+        "यात्रा"
+      ],
+      "syntheticNotes": [
+        "सुबह की रोशनी",
+        "शांत गली",
+        "बारिश के बाद",
+        "ताज़ी हवा"
+      ],
+      "captures": {
+        "floating": {
+          "file": "hi-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "68ecf4690bd914411880268ed0c2e511f9bee0092f79bf4aa92b17639a7e7974"
+        },
+        "fullscreen": {
+          "file": "hi-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "f0af8124836ef39db3134f47e500daafeee4cd430eda26337cc317f4dade3ef6"
+        }
       }
     },
     "fa": {
       "tag": "fa",
       "direction": "rtl",
       "labels": {
-        "notes": "یادداشت‌ها",
+        "book_default": "یادداشت‌ها ۱",
+        "add_note": "افزودن یادداشت",
+        "rename": "تغییر نام",
         "paste": "جای‌گذاری",
-        "copyAll": "کپی همه",
-        "floatingBubble": "حباب شناور"
+        "copy_all": "کپی همه",
+        "undo": "واگرد"
       },
+      "sampleNotebooks": [
+        "واژه‌های پیاده‌روی صبحگاهی",
+        "در کافه",
+        "سفر"
+      ],
       "syntheticNotes": [
         "نور صبح",
         "کوچهٔ خلوت",
         "بعد از باران",
-        "هوای تازه",
-        "در راه خانه"
+        "هوای تازه"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "fa-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 146820,
-        "sha256": "91a3af08cace40f64476d39c5068452ba99fe9d57bf030e33975ebfefee42dd3"
-      },
-      "fullscreen": {
-        "file": "fa-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 111506,
-        "sha256": "64486f9c0e1c1527f6025d0061de83b7640c84dfe839ed35b3eebb6d758c4c6e"
+      "captures": {
+        "floating": {
+          "file": "fa-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "7a90a3c742323a3f006199c4f5ae9f2ea83a976f352dfa1213cca1ff12e40c15"
+        },
+        "fullscreen": {
+          "file": "fa-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "ce964fea1c69ea03c425b28bdea0e52e57142264d748412524767ef59411fb8f"
+        }
       }
     },
     "ar": {
       "tag": "ar",
       "direction": "rtl",
       "labels": {
-        "notes": "الملاحظات",
+        "book_default": "الملاحظات ١",
+        "add_note": "إضافة ملاحظة",
+        "rename": "إعادة التسمية",
         "paste": "لصق",
-        "copyAll": "نسخ الكل",
-        "floatingBubble": "الفقاعة العائمة"
+        "copy_all": "نسخ الكل",
+        "undo": "تراجع"
       },
+      "sampleNotebooks": [
+        "كلمات من نزهات الصباح",
+        "في المقهى",
+        "السفر"
+      ],
       "syntheticNotes": [
         "ضوء الصباح",
         "شارع هادئ",
         "بعد المطر",
-        "هواء نقي",
-        "في الطريق إلى البيت"
+        "هواء نقي"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "ar-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 156859,
-        "sha256": "6942bea0002c3d8f6a2dc91a9f33b3e4a12b2a0c3c35d53637ff187055b8b207"
-      },
-      "fullscreen": {
-        "file": "ar-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 118801,
-        "sha256": "330d449b7fd70fe3d08a7dccd5d8adb7afa1e8ac25e3a41482088d168c992ea9"
+      "captures": {
+        "floating": {
+          "file": "ar-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "a8dff6665a734682cb86294a5f95682bbe2799e53767ca080a6ac615246f69e5"
+        },
+        "fullscreen": {
+          "file": "ar-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "297a9a348be3604ca944a0644160642612b15f976f8078b7f5910f9e7d14132b"
+        }
       }
     },
     "ru": {
       "tag": "ru",
       "direction": "ltr",
       "labels": {
-        "notes": "Заметки",
+        "book_default": "Заметки 1",
+        "add_note": "Добавить заметку",
+        "rename": "Переименовать",
         "paste": "Вставить",
-        "copyAll": "Копировать всё",
-        "floatingBubble": "Плавающий значок"
+        "copy_all": "Копировать всё",
+        "undo": "Отменить"
       },
+      "sampleNotebooks": [
+        "Утренние прогулки",
+        "В кафе",
+        "Путешествия"
+      ],
       "syntheticNotes": [
         "утренний свет",
         "тихая улица",
         "после дождя",
-        "свежий воздух",
-        "по дороге домой"
+        "свежий воздух"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "ru-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 151031,
-        "sha256": "761dd0abddc5e5935e54242f8bceb7937ad2c4cd9085d032c3095c75806f46c8"
-      },
-      "fullscreen": {
-        "file": "ru-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 119499,
-        "sha256": "fd6be369b35500b227a2c3ed4964b3a26ad80a9b6b308ee8d25a7228163f6c0b"
+      "captures": {
+        "floating": {
+          "file": "ru-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "20e36011f08b131fb4fa5f072ce88a3bb52eb808ab812b669bfdf1e10df01d11"
+        },
+        "fullscreen": {
+          "file": "ru-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "4d85bbfe416663080cd4eb7eac0562c9286a57e98918554f33f0caa5562fcc0e"
+        }
       }
     },
     "uk": {
       "tag": "uk",
       "direction": "ltr",
       "labels": {
-        "notes": "Нотатки",
+        "book_default": "Нотатки 1",
+        "add_note": "Додати нотатку",
+        "rename": "Перейменувати",
         "paste": "Вставити",
-        "copyAll": "Копіювати все",
-        "floatingBubble": "Рухома бульбашка"
+        "copy_all": "Копіювати все",
+        "undo": "Скасувати"
       },
+      "sampleNotebooks": [
+        "Ранкові прогулянки",
+        "У кав’ярні",
+        "Подорожі"
+      ],
       "syntheticNotes": [
         "ранкове світло",
         "тиха вулиця",
         "після дощу",
-        "свіже повітря",
-        "дорогою додому"
+        "свіже повітря"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "uk-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 144336,
-        "sha256": "e7274587219429b538eaca059682129f3627581cb7d6593733c5d75da7c731dc"
-      },
-      "fullscreen": {
-        "file": "uk-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 118963,
-        "sha256": "cf18551df72ad7d8874009da01b3ef228b94c5858e43bde2f693e3a59213de14"
+      "captures": {
+        "floating": {
+          "file": "uk-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "dd926ad7ac8d501fb9af8b8f51305d0669e047ea9c3eab2bcfe420c0f9e1c0f3"
+        },
+        "fullscreen": {
+          "file": "uk-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "01b19a593ef20fb435f0b8dc733d42e643bfc2cdfc3257b5dc4a4f3108048f5a"
+        }
       }
     },
     "zh": {
       "tag": "zh-Hans",
       "direction": "ltr",
       "labels": {
-        "notes": "笔记",
+        "book_default": "笔记 1",
+        "add_note": "添加笔记",
+        "rename": "重命名",
         "paste": "粘贴",
-        "copyAll": "全部复制",
-        "floatingBubble": "悬浮气泡"
+        "copy_all": "全部复制",
+        "undo": "撤销"
       },
+      "sampleNotebooks": [
+        "清晨散步时的词语",
+        "在咖啡馆",
+        "旅行"
+      ],
       "syntheticNotes": [
         "清晨的阳光",
         "安静的街道",
         "雨后",
-        "新鲜空气",
-        "回家的路上"
+        "新鲜空气"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "zh-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 137352,
-        "sha256": "0b40317ef62e5c322ed090942e54794fd3a42a417263e55859c2fc746c085eb3"
-      },
-      "fullscreen": {
-        "file": "zh-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 113394,
-        "sha256": "4dc657da60fd6f5ee0950d536f620fcd4bf7e3fa10205551debf693ce442c6f6"
+      "captures": {
+        "floating": {
+          "file": "zh-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "dbdc1c3245001a34d8f12860afd442ea97fbbba38df07dba0228ad4c3324799a"
+        },
+        "fullscreen": {
+          "file": "zh-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "9cc68863ad167b1ede562ac160c014f1c85188dc70eef8b7f804001640afe9c6"
+        }
       }
     },
     "ja": {
       "tag": "ja",
       "direction": "ltr",
       "labels": {
-        "notes": "メモ",
+        "book_default": "メモ 1",
+        "add_note": "メモを追加",
+        "rename": "名前を変更",
         "paste": "貼り付け",
-        "copyAll": "すべてコピー",
-        "floatingBubble": "フローティングバブル"
+        "copy_all": "すべてコピー",
+        "undo": "元に戻す"
       },
+      "sampleNotebooks": [
+        "朝の散歩の言葉",
+        "カフェで",
+        "旅行"
+      ],
       "syntheticNotes": [
         "朝の光",
         "静かな通り",
         "雨上がり",
-        "新鮮な空気",
-        "家への帰り道"
+        "新鮮な空気"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "ja-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 157876,
-        "sha256": "6912bec0dbadba8e67186b8c78c49ff448a1ac0cf9dca14cae3651523f1712f7"
-      },
-      "fullscreen": {
-        "file": "ja-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 130767,
-        "sha256": "7eb92fa9f2ff11bbcece38ecaa15717ff18a7bc30059189cc3b8246a96a9e87d"
+      "captures": {
+        "floating": {
+          "file": "ja-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "eb096f06b76da1d44e55921192bbd8b13a1af48eb63ff1104a613b1c51317a53"
+        },
+        "fullscreen": {
+          "file": "ja-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "1384ad5a4ac8e983909af01b0e1fd0799b3bd012bcad43b8b91a0d7ba7f13049"
+        }
       }
     },
     "ko": {
       "tag": "ko",
       "direction": "ltr",
       "labels": {
-        "notes": "메모",
+        "book_default": "메모 1",
+        "add_note": "메모 추가",
+        "rename": "이름 변경",
         "paste": "붙여넣기",
-        "copyAll": "모두 복사",
-        "floatingBubble": "플로팅 버블"
+        "copy_all": "모두 복사",
+        "undo": "실행 취소"
       },
+      "sampleNotebooks": [
+        "아침 산책 어휘",
+        "카페에서",
+        "여행"
+      ],
       "syntheticNotes": [
         "아침 햇살",
         "조용한 거리",
         "비가 그친 뒤",
-        "신선한 공기",
-        "집에 가는 길"
+        "신선한 공기"
       ],
-      "checksPassed": true,
-      "floating": {
-        "file": "ko-floating.png",
-        "width": 2112,
-        "height": 1896,
-        "bytes": 111792,
-        "sha256": "deccb940a8ccd918cf4d4daa5e85c5d462bb00250b80d435dd54590b2cc6d542"
-      },
-      "fullscreen": {
-        "file": "ko-fullscreen.png",
-        "width": 1440,
-        "height": 2880,
-        "bytes": 95082,
-        "sha256": "93a97d6c8e225827f9930657fcd702d458aae309c590aa3289b8b908afdfc63b"
+      "captures": {
+        "floating": {
+          "file": "ko-floating.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "49690f1259a635d541426793530815c6bf2be84538c38f204108b6c9704ad4fe"
+        },
+        "fullscreen": {
+          "file": "ko-fullscreen.png",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "978a860bd83c96cebc13fe877f33512cbf9adf27fbd21fee691f625ca6660642"
+        }
       }
     }
-  },
-  "covers": {
-    "source": "Existing 2172 × 724 WebPs resampled to 3240 × 1080, 83 px transparent corner radius",
-    "assets": [
-      {
-        "file": "cover.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1802232,
-        "sha256": "a0a2d283da603280830ef49000f8e4e863b6109511599b77ab8586fc73bc12dc"
-      },
-      {
-        "file": "cover-ar.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1674883,
-        "sha256": "c0430e42339edf163a12ac59043f16371fd14a8a5d28254da71871757454146a"
-      },
-      {
-        "file": "cover-el.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1681439,
-        "sha256": "5a760e70ce197ebcf3597189a5068c815140bd8fdfa216974e0af7f7bafdf4d2"
-      },
-      {
-        "file": "cover-fa.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1835456,
-        "sha256": "4668f334b6d29a3a3b1babb635897d11276c034cfa1c088108f335853ec005fd"
-      },
-      {
-        "file": "cover-hi.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1678799,
-        "sha256": "df58afe26804714e47508fd0b4633b7dffee0a9c456d75dd2d63232ccf2925a1"
-      },
-      {
-        "file": "cover-ja.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1832023,
-        "sha256": "22c991e3226232cfbf58f97b7b5123393e7b70021015b73b7dbcf9e1f76acffc"
-      },
-      {
-        "file": "cover-ko.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1821213,
-        "sha256": "ab9fd7f0da892573f5c88065cc42b168c8fcc1963dbdee6468be7cc7b1314a0c"
-      },
-      {
-        "file": "cover-ru.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1674775,
-        "sha256": "9cee9bf198e10b4ae8009146b60c13337722e6a6870129bbf64702dbc7998d90"
-      },
-      {
-        "file": "cover-uk.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1669597,
-        "sha256": "14384ace29a34a29ca4c548023766edb5e8022836f7c9fd526ff9a96f18e1395"
-      },
-      {
-        "file": "cover-zh.png",
-        "width": 3240,
-        "height": 1080,
-        "bytes": 1836216,
-        "sha256": "5bf3ff3b1f977a1891f2ff5283f2584efac86bee32c2a95ac7910786731e25d4"
-      }
-    ]
   }
 }

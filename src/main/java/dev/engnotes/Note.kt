@@ -32,14 +32,14 @@ interface Preferences {
     fun put(values: Map<String, String>)
 }
 
-class Store(private val prefs: Preferences) {
+class Store(private val prefs: Preferences, private val textKey: String = "note") {
     fun load() = Note(
-        prefs.get("note").orEmpty(),
+        prefs.get(textKey).orEmpty(),
         Mode.entries.find { it.name == prefs.get("mode") } ?: Mode.SYSTEM,
         Accent.entries.find { it.name == prefs.get("accent") } ?: Accent.INK
     )
 
     fun save(note: Note) = prefs.put(mapOf(
-        "note" to note.text, "mode" to note.mode.name, "accent" to note.accent.name
+        textKey to note.text, "mode" to note.mode.name, "accent" to note.accent.name
     ))
 }

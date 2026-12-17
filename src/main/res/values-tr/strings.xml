@@ -34,4 +34,12 @@
     <string name="language">Dil</string>
     <string name="open_fullscreen">Düzenleyiciyi tam ekran aç</string>
     <string name="return_bubble">Yüzen baloncuğa dön</string>
+    <string name="book_default">Notlar %1$d</string>
+    <string name="book_actions">%1$s seçenekleri</string>
+    <string name="rename">Yeniden adlandır</string>
+    <string name="add_note">Not ekle</string>
+    <string name="book_name">Ad (isteğe bağlı)</string>
+    <string name="save_name">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="restore_book">%1$s içeriğini geri yükle</string>
 </resources>

@@ -17,16 +17,64 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.compositeOver
 
+internal data class Notebook(val id: Long, val name: String? = null)
+
 class NotesApp : Application() {
     private val file by lazy { getSharedPreferences("private", MODE_PRIVATE) }
-    private val store by lazy {
-        Store(object : Preferences {
-            override fun get(key: String) = file.getString(key, null)
-            override fun put(values: Map<String, String>) {
-                file.edit { values.forEach { (key, value) -> putString(key, value) } }
-            }
-        })
+    // The original key *is* notebook 1. Opening an old install never copies, clears
+    // or rewrites it. Further books exist iff their text key exists, even when empty.
+    private fun textKey(id: Long) = if (id == 1L) "note" else "note.$id"
+    private val preferences = object : Preferences {
+        override fun get(key: String) = file.getString(key, null)
+        override fun put(values: Map<String, String>) {
+            file.edit { values.forEach { (key, value) -> putString(key, value) } }
+        }
     }
+    private fun store(id: Long) = Store(preferences, textKey(id))
+    internal var books by mutableStateOf(listOf(Notebook(1)))
+        private set
+    internal var active by mutableLongStateOf(1L)
+        private set
+    internal val current get() = books.first { it.id == active }
+    internal val nextId get() = books.last().id + 1
+    // A return to the same notebook is a new visit, even before recomposition.
+    internal var visit by mutableLongStateOf(0L)
+        private set
+    internal var revision by mutableLongStateOf(0L)
+        private set
+
+    private fun activate(id: Long) {
+        active = id
+        visit++
+        revision++
+        note = store(id).load()
+        selection = TextRange(note.text.length)
+    }
+
+    internal fun selectBook(id: Long) {
+        if (id == active || books.none { it.id == id }) return
+        file.edit { putLong("selected", id) }
+        activate(id)
+    }
+
+    internal fun createBook(name: String = "") {
+        val book = Notebook(nextId, name.ifBlank { null })
+        // One atomic SharedPreferences edit, with Android's backup-file recovery.
+        file.edit {
+            putString(textKey(book.id), "")
+            putString("name.${book.id}", book.name)
+            putLong("selected", book.id)
+        }
+        books = books + book
+        activate(book.id)
+    }
+
+    internal fun renameBook(id: Long, name: String) {
+        if (name.isBlank() || books.none { it.id == id }) return
+        file.edit { putString("name.$id", name) }
+        books = books.map { if (it.id == id) it.copy(name = name) else it }
+    }
+
     var note by mutableStateOf(Note())
         private set
     // Keep only the cursor/selection across windows. Composition belongs to each IME.
@@ -41,28 +89,29 @@ class NotesApp : Application() {
         private set
     var refreshNotification: (() -> Unit)? = null
 
-    // A single process-local slot, never put in saved instance state or preferences.
-    private var deleted by mutableStateOf<String?>(null)
-    val canUndo get() = deleted != null
-
-    private fun replaceText(text: String) {
-        selection = TextRange(text.length)
-        note = note.copy(text = text)
-        file.edit { putString("note", text) }
-    }
+    // Shared between windows, intentionally limited to this process.
+    private data class Clear(val id: Long, val text: String)
+    private val history = mutableStateListOf<Clear>()
+    val canUndo get() = history.isNotEmpty()
+    internal val undoBook get() = history.lastOrNull()?.let { last -> books.first { it.id == last.id } }
 
     fun deleteAll() {
         if (note.text.isEmpty()) return
-        deleted = note.text
-        replaceText("")
+        // As in 1.0, only the last non-empty clear of a given note is undoable.
+        history.removeAll { it.id == active }
+        if (history.size == 10) history.removeAt(0)
+        history.add(Clear(active, note.text))
+        update(note.copy(text = ""))
     }
 
     fun undo() {
-        val old = deleted ?: return
-        deleted = null
-        val newer = note.text
+        if (!canUndo) return
+        val (id, old) = history.removeAt(history.lastIndex)
+        val newer = file.getString(textKey(id), "").orEmpty()
         val join = if (newer.isEmpty() || old.last() in "\r\n" || newer.first() in "\r\n") "" else "\n"
-        replaceText(old + join + newer)
+        val restored = old + join + newer
+        if (id == active) update(note.copy(text = restored))
+        else file.edit { putString(textKey(id), restored) }
     }
 
     fun selectLanguage(choice: Language) {
@@ -82,17 +131,25 @@ class NotesApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        note = store.load()
-        selection = TextRange(note.text.length)
+        val ids = file.all.keys.mapNotNull { key ->
+            if (key.startsWith("note.")) key.substringAfter('.').toLongOrNull()
+                ?.takeIf { it > 1 && textKey(it) == key } else null
+        }
+        books = (listOf(1L) + ids.sorted()).map { Notebook(it, file.getString("name.$it", null)) }
+        val selected = file.getLong("selected", 1L)
+        activate(if (books.any { it.id == selected }) selected else 1L)
         val tag = languages.getString("tag", null)
         language = Language.entries.find { it.tag == tag } ?: Language.EN
     }
 
     fun update(value: Note) {
         if (note != value) {
-            if (note.text != value.text) selection = TextRange(value.text.length)
+            if (note.text != value.text) {
+                revision++
+                selection = TextRange(value.text.length)
+            }
             note = value
-            store.save(value)
+            store(active).save(value)
         }
     }
 }

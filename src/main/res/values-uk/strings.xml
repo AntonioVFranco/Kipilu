@@ -34,4 +34,12 @@
     <string name="language">Мова</string>
     <string name="open_fullscreen">Відкрити редактор на весь екран</string>
     <string name="return_bubble">Повернутися до рухомої бульбашки</string>
+    <string name="book_default">Нотатки %1$d</string>
+    <string name="book_actions">Параметри %1$s</string>
+    <string name="rename">Перейменувати</string>
+    <string name="add_note">Додати нотатку</string>
+    <string name="book_name">Назва (необов’язково)</string>
+    <string name="save_name">Зберегти</string>
+    <string name="cancel">Скасувати</string>
+    <string name="restore_book">Скасувати очищення в %1$s</string>
 </resources>

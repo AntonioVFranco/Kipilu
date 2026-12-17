@@ -10,24 +10,25 @@
 
 <p dir="ltr"><small>Richiede Android 11 o versioni successive.</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-it.png" alt="Scarica Kipilu 1.0" height="36"></a></p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.2"><img src="../assets/download-it.png" alt="Scarica Kipilu 1.2" height="36"></a></p>
 
 <h2 dir="ltr">Come usare Kipilu</h2>
 
 <ol dir="ltr">
-<li>Scarica l’APK da GitHub Releases, aprilo su Android e segui le istruzioni per l’installazione.</li>
+<li>Scarica l’APK da GitHub Releases, aprilo su Android e segui le istruzioni per l’installazione. Se usi la versione 1.0, installa la 1.2 senza disinstallare Kipilu. Ritroverai il tuo elenco in <strong>Note 1</strong>.</li>
 <li>Apri Kipilu e autorizzalo a mostrarsi sopra le altre app. La bolla può così comparire mentre leggi.</li>
+<li>Tocca il nome del quaderno per passare a un altro elenco. Scegli <strong>Aggiungi nota</strong> per creare un quaderno. Per rinominarlo, apri il menu con i tre puntini accanto al nome e scegli <strong>Rinomina</strong>.</li>
 <li>Dopo aver copiato una parola o una frase in Chrome o in un’altra app, bastano tre tocchi per tornare a leggere: tocca la bolla per aprire Kipilu, tocca <strong>Incolla</strong> e chiudi il pannello. Ogni voce va su una riga a sé.</li>
 <li>Tocca l’icona di espansione per aprire l’editor a tutto schermo. Con l’icona inversa torni alla bolla fluttuante.</li>
-<li>Tocca <strong>Copia tutto</strong> per portare l’elenco in una chat o in un’altra app. Il cestino svuota la lista. Se lo tocchi per sbaglio, usa <strong>Annulla</strong> prima di chiudere la sessione.</li>
+<li><strong>Incolla</strong> e <strong>Copia tutto</strong> agiscono solo sul quaderno selezionato. Il cestino cancella il testo e conserva il quaderno. Nella stessa sessione, <strong>Annulla</strong> ripristina il testo nel quaderno originale anche se sei passato a un altro.</li>
 </ol>
 
 <h2 dir="ltr">Screenshot</h2>
 
-<p align="center"><img src="../assets/screenshots/it-floating.png" alt="Blocco note fluttuante" width="320"> <img src="../assets/screenshots/it-fullscreen.png" alt="Editor a tutto schermo" width="260"></p>
+<p align="center"><img src="../assets/screenshots/it-floating.png" alt="Pannello mobile con un elenco di vocaboli" width="320"> <img src="../assets/screenshots/it-fullscreen.png" alt="Selettore dei quaderni con un segno di spunta accanto al quaderno attivo" width="320"></p>
 
 <p align="center" dir="ltr"><em>Schermate di test su Android, con note di esempio.</em></p>
 
 <h2 dir="ltr">Le tue note</h2>
 
-<p dir="ltr">Se chiudi Kipilu per sbaglio, al prossimo avvio ritroverai sul dispositivo le parole e le frasi salvate. L’elenco resta finché non lo cancelli. Kipilu legge gli appunti quando tocchi Incolla.</p>
+<p dir="ltr">Kipilu salva ogni quaderno sul dispositivo e riapre l’ultimo che hai usato. Kipilu legge gli appunti quando tocchi Incolla.</p>

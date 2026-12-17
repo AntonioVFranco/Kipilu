@@ -34,4 +34,12 @@
     <string name="language">Langue</string>
     <string name="open_fullscreen">Ouvrir l’éditeur en plein écran</string>
     <string name="return_bubble">Revenir à la bulle flottante</string>
+    <string name="book_default">Notes %1$d</string>
+    <string name="book_actions">Options de %1$s</string>
+    <string name="rename">Renommer</string>
+    <string name="add_note">Ajouter une note</string>
+    <string name="book_name">Nom (facultatif)</string>
+    <string name="save_name">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="restore_book">Annuler l’effacement dans %1$s</string>
 </resources>

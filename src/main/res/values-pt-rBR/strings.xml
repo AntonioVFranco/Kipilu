@@ -34,4 +34,12 @@
     <string name="language">Idioma</string>
     <string name="open_fullscreen">Abrir editor em tela cheia</string>
     <string name="return_bubble">Voltar à bolha flutuante</string>
+    <string name="book_default">Notas %1$d</string>
+    <string name="book_actions">Opções de %1$s</string>
+    <string name="rename">Renomear</string>
+    <string name="add_note">Adicionar nota</string>
+    <string name="book_name">Nome (opcional)</string>
+    <string name="save_name">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="restore_book">Desfazer limpeza de %1$s</string>
 </resources>

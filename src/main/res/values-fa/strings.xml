@@ -34,4 +34,12 @@
     <string name="language">زبان</string>
     <string name="open_fullscreen">باز کردن ویرایشگر در حالت تمام‌صفحه</string>
     <string name="return_bubble">بازگشت به حباب شناور</string>
+    <string name="book_default">یادداشت‌ها %1$d</string>
+    <string name="book_actions">گزینه‌های %1$s</string>
+    <string name="rename">تغییر نام</string>
+    <string name="add_note">افزودن یادداشت</string>
+    <string name="book_name">نام (اختیاری)</string>
+    <string name="save_name">ذخیره</string>
+    <string name="cancel">لغو</string>
+    <string name="restore_book">بازگردانی متن پاک‌شده در %1$s</string>
 </resources>

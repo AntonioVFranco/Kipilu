@@ -34,4 +34,12 @@
     <string name="language">언어</string>
     <string name="open_fullscreen">전체 화면으로 편집기 열기</string>
     <string name="return_bubble">플로팅 버블로 돌아가기</string>
+    <string name="book_default">메모 %1$d</string>
+    <string name="book_actions">%1$s 옵션</string>
+    <string name="rename">이름 변경</string>
+    <string name="add_note">메모 추가</string>
+    <string name="book_name">이름(선택 사항)</string>
+    <string name="save_name">저장</string>
+    <string name="cancel">취소</string>
+    <string name="restore_book">%1$s 내용 삭제 실행 취소</string>
 </resources>

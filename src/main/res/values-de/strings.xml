@@ -34,4 +34,12 @@
     <string name="language">Sprache</string>
     <string name="open_fullscreen">Editor im Vollbild öffnen</string>
     <string name="return_bubble">Zur schwebenden Blase zurückkehren</string>
+    <string name="book_default">Notizen %1$d</string>
+    <string name="book_actions">Optionen für %1$s</string>
+    <string name="rename">Umbenennen</string>
+    <string name="add_note">Notiz hinzufügen</string>
+    <string name="book_name">Name (optional)</string>
+    <string name="save_name">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="restore_book">Löschen in %1$s rückgängig machen</string>
 </resources>

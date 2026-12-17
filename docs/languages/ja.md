@@ -10,24 +10,25 @@
 
 <p dir="ltr"><small>Android 11 以降が必要です。</small></p>
 
-<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.0"><img src="../assets/download-ja.png" alt="Kipilu 1.0（APK）をダウンロード" height="36"></a></p>
+<p align="center"><a href="https://github.com/AntonioVFranco/Kipilu/releases/tag/v1.2"><img src="../assets/download-ja.png" alt="Kipilu 1.2（APK）をダウンロード" height="36"></a></p>
 
 <h2 dir="ltr">使い方</h2>
 
 <ol dir="ltr">
-<li>GitHub Releases から APK をダウンロードし、Android 端末で開いて画面の案内に沿ってインストールします。</li>
+<li>GitHub Releases から APK をダウンロードし、Android 端末で開いて画面の案内に沿ってインストールします。 1.0 をお使いの場合は、Kipilu をアンインストールせずに 1.2 をインストールしてください。これまでのリストは自動的に「<strong>メモ 1</strong>」に引き継がれます。</li>
 <li>Kipilu を開き、他のアプリの上に表示する権限を許可すると、フローティングボタンを使えます。</li>
+<li>ノート名をタップするとリストを切り替えられます。「<strong>メモを追加</strong>」で新しいノートを作成できます。名前を変えるには、ノート名の横にある三点メニューから「<strong>名前を変更</strong>」を選びます。</li>
 <li>Chrome やほかのアプリで単語やフレーズをコピーしたら、3 回のタップで読書に戻れます。フローティングボタンで Kipilu を開き、<strong>貼り付け</strong>をタップして、パネルを閉じるだけです。項目は 1 件ずつ別の行に追加されます。</li>
 <li>拡大アイコンをタップすると全画面に切り替わり、縮小アイコンをタップするとフローティング表示に戻ります。</li>
-<li>「すべてコピー」でリストをコピーして、好きなところで共有できます。ゴミ箱アイコンでリストを空にできます。同じセッション内なら「元に戻す」で復元できます。</li>
+<li>「<strong>貼り付け</strong>」と「<strong>すべてコピー</strong>」の対象は選択中のノートだけです。ごみ箱をタップすると本文だけが消え、ノートは残ります。同じセッション中なら、別のノートに切り替えた後でも「<strong>元に戻す</strong>」で元のノートに本文を戻せます。</li>
 </ol>
 
 <h2 dir="ltr">スクリーンショット</h2>
 
-<p align="center"><img src="../assets/screenshots/ja-floating.png" alt="フローティングメモ" width="320"> <img src="../assets/screenshots/ja-fullscreen.png" alt="全画面エディター" width="260"></p>
+<p align="center"><img src="../assets/screenshots/ja-floating.png" alt="単語リストを表示したフローティングパネル" width="320"> <img src="../assets/screenshots/ja-fullscreen.png" alt="使用中のノートにチェックが付いたノート一覧" width="320"></p>
 
 <p align="center" dir="ltr"><em>サンプルのメモを使った Android テスト画面です。</em></p>
 
 <h2 dir="ltr">プライバシー</h2>
 
-<p dir="ltr">うっかり Kipilu を閉じても、保存した単語やフレーズは端末に残り、次に開いたときに確認できます。リストは自分で消去するまで残ります。Kipilu がクリップボードを読み取るのは「貼り付け」をタップしたときです。</p>
+<p dir="ltr">各ノートは端末に保存され、次回の起動時には最後に使ったノートが開きます。Kipilu がクリップボードを読み取るのは「貼り付け」をタップしたときです。</p>

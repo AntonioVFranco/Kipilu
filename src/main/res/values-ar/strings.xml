@@ -34,4 +34,12 @@
     <string name="language">اللغة</string>
     <string name="open_fullscreen">فتح المحرّر بملء الشاشة</string>
     <string name="return_bubble">العودة إلى الفقاعة العائمة</string>
+    <string name="book_default">الملاحظات %1$d</string>
+    <string name="book_actions">خيارات %1$s</string>
+    <string name="rename">إعادة التسمية</string>
+    <string name="add_note">إضافة ملاحظة</string>
+    <string name="book_name">الاسم (اختياري)</string>
+    <string name="save_name">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="restore_book">التراجع عن المسح في %1$s</string>
 </resources>
